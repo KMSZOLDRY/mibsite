@@ -300,6 +300,7 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
         <a class="btn" href="https://cal.com/mibcontact/15min" target="_blank" rel="noopener" style="margin-top:12px;display:inline-flex">Réserver mon point offert (15 min) →</a>
         <p class="err" id="err5" hidden style="margin-top:12px"></p>
       </div>
+
     </div>
   </div>
 </div>
