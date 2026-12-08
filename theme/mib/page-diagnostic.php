@@ -9,7 +9,7 @@
  */
 get_header(); ?>
 
-<title>Diagnostic MIB</title>
+<title>Diagnostic Offert : Libérez jusqu'à 10h/semaine | Manager In Business</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <!-- Montserrat chargé via mib.css (woff2 auto-hébergés dans le thème) -->
 <style>
@@ -157,16 +157,16 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
   <div class="hero">
     <div>
       <p class="eyebrow">Diagnostic MIB · offert</p>
-      <h1>Récupérez des heures chaque semaine. <em>On vous montre où.</em></h1>
-      <p class="sub">Devis, factures, relances : on optimise, vous travaillez.</p>
-      <p class="lead">Notre IA étudie votre activité. Un expert MIB relit votre rapport avant envoi : tâches à optimiser, heures récupérables, plan d'action par étapes.</p>
+      <h1>Libérez 5 à 10 heures par semaine. <em>On vous montre comment.</em></h1>
+      <p class="sub">Devis, factures, relances : on simplifie votre quotidien, vous développez votre chiffre d'affaires.</p>
+      <p class="lead">Nous analysons vos tâches répétitives pour chiffrer vos gains de temps et de rentabilité. Votre collaborateur dédié relit votre plan d'action avant envoi pour vous garantir des solutions concrètes et sereines.</p>
       <ul class="badges">
-        <li>Offert</li><li>Relu par un humain</li><li>Adapté à votre taille</li><li>Sans engagement</li>
+        <li>Offert</li><li>Relu par votre collaborateur dédié</li><li>Sur-mesure</li><li>Sans engagement</li>
       </ul>
       <div class="scale-mini" aria-label="Les trois niveaux de solution">
-        <div><b>Seul(e)</b>Un assistant IA configuré pour votre métier</div>
-        <div><b>Petite équipe</b>Des automatisations prêtes à l'emploi</div>
-        <div><b>PME</b>Une infrastructure hébergée en France</div>
+        <div><b>Seul(e)</b>Un assistant sur-mesure adapté à votre métier</div>
+        <div><b>Petite équipe</b>Des tâches clés gérées automatiquement</div>
+        <div><b>PME</b>Un espace sécurisé et hébergé en France ou dans l'UE</div>
       </div>
     </div>
 
@@ -175,7 +175,7 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
 
       <!-- Étape 1 -->
       <div id="s1">
-        <h2>Votre diagnostic en 30 secondes</h2>
+        <h2>Estimez vos gains en 30 secondes</h2>
         <form id="f1" novalidate>
           <label class="f" for="prenom">Prénom
             <input type="text" id="prenom" autocomplete="given-name" placeholder="Votre prénom">
@@ -183,7 +183,7 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
           <label class="f" for="email">E-mail
             <input type="email" id="email" autocomplete="email" placeholder="vous@entreprise.fr">
           </label>
-          <label class="f" for="site">Site internet <small>(facultatif, il nous aide à comprendre votre activité)</small>
+          <label class="f" for="site">Site internet <small>(facultatif, pour affiner nos recommandations)</small>
             <input type="url" id="site" inputmode="url" placeholder="www.votre-entreprise.fr">
           </label>
           <label class="f" for="secteur" id="secteurWrap">Votre secteur
