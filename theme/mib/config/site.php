@@ -1,6 +1,6 @@
 <?php
 /**
- * Configuration statique du site MIB — Man in Back.
+ * Configuration statique du site MIB — Manager in Busines.
  *
  * Tout ce qui change moins d'une fois par an vit ici, pas en base :
  * le fichier est compilé une fois par OPcache puis servi depuis la RAM,
@@ -15,12 +15,12 @@ return array(
 
 	'brand' => array(
 		'name'        => 'MIB',
-		'long_name'   => 'Man in Back',
+		'long_name'   => 'Manager in Business',
 		'promise'     => 'Voir plus tôt. Comprendre plus vite. Agir au bon endroit.',
-		'signature'   => array( "Rendre visible l'intelligence", 'qui agit derrière la performance.' ),
-		'description' => "MIB relie la performance de vos équipes et celle de vos outils numériques. Nous repérons ce qui se dérègle, puis nous envoyons le bon spécialiste au bon endroit.",
-		'hero_lead'   => 'Plus de 25 métiers du digital. Plus de 15 experts en santé, fluidité, bien-être et performance métier. Votre expert, nous l’avons.',
-		'email'       => 'contact@maninback.com',
+		'signature'   => array( "Gagnez en temps, en sérénité", 'et en rentabilité chaque mois.' ),
+		'description' => "MIB aligne vos outils numériques et l'organisation de vos équipes pour libérer votre temps, fluidifier votre quotidien et sécuriser votre croissance.",
+		'hero_lead'   => 'Un collaborateur dédié et les meilleurs spécialistes à vos côtés pour alléger votre charge mentale, attirer des clients et développer votre activité.',
+		'email'       => 'contact@managerinbusiness.com',
 		'cal_url'     => 'https://cal.com/maninback/audit',
 		'city'        => 'Toulouse',
 		'postal_code' => '31200',
@@ -29,7 +29,7 @@ return array(
 
 	// Appel à l'action unique du site.
 	'cta' => array(
-		'label' => 'Obtenir mon diagnostic',
+		'label' => 'Réserver mon diagnostic gratuit',
 		'note'  => '15 min · gratuit · sans engagement',
 	),
 
@@ -47,76 +47,77 @@ return array(
 	'home' => array(
 
 		'problem' => array(
-			'label' => 'Le constat',
-			'title' => 'Le digital va plus vite que vos équipes.',
-			'text'  => 'Chaque nouvel outil a un effet humain. Nous le voyons avant vous.',
+			'label' => 'Votre quotidien',
+			'title' => 'Trop d’outils, pas assez de temps : reprenez le contrôle',
+			'text'  => 'Vos outils numériques doivent vous faire gagner des heures et des clients, jamais alourdir votre charge mentale.',
 			'more'  => array(
-				"IA, automatisation, nouveaux logiciels, travail hybride : chaque changement numérique modifie les rythmes, les compétences et la charge mentale. Fatigue, perte de repères, décrochage d'une partie de l'équipe.",
-				"L'inverse est vrai : un outil mal adopté ne rapporte rien. La performance digitale et la performance humaine forment une seule boucle. C'est elle que nous surveillons.",
+				"Logiciels dispersés, tâches répétitives, arrivée de l'IA : sans accompagnement humain, le numérique crée de la fatigue et vous éloigne de votre cœur de métier.",
+				"Un outil mal adapté ou mal compris par vos équipes ne rapporte rien. C'est pourquoi votre collaborateur dédié aligne vos outils et votre organisation pour sécuriser votre rentabilité.",
 			),
 			'pains' => array(
-				array( 'q' => 'Mon site ne m’apporte aucun client.', 'to' => 'web-design-communication' ),
-				array( 'q' => 'Je n’ai plus d’énergie en fin de semaine.', 'to' => 'performance-humaine' ),
-				array( 'q' => 'Mon équipe décroche depuis le nouvel outil.', 'to' => 'rse-qualite-de-vie-au-travail' ),
-				array( 'q' => 'Je veux utiliser l’IA, mais je ne sais pas par où commencer.', 'to' => 'ingenierie-data-ia' ),
+				array( 'q' => 'Je veux gagner du temps grâce à l’IA, mais je ne sais pas par où commencer..', 'to' => 'ingenierie-data-ia' ),
+				array( 'q' => 'Mes équipes sont sous pression et j’aimerais plus de fluidité au quotidien.', 'to' => 'performance-humaine' ),
+				array( 'q' => 'Je veux structurer mon entreprise pour grandir sereinement, sans m’épuiser.', 'to' => 'rse-qualite-de-vie-au-travail' ),
+				array( 'q' => 'Mon site ne m’apporte pas assez de clients qualifiés et je perds des opportunités.', 'to' => 'web-design-communication' ),
+				
 			),
 		),
 
 		'answer' => array(
 			'label' => 'La réponse MIB',
-			'title' => 'Humain et digital : une seule boucle.',
-			'text'  => 'Une baisse n’est pas toujours un danger. Nous gardons votre cap.',
+			'title' => 'Vos outils et vos équipes avancent enfin au même rythme.',
+			'text'  => 'Nous alignons votre organisation humaine et vos outils numériques pour libérer votre temps et sécuriser votre rentabilité.',
 			'more'  => array(
-				"Nous ne traitons pas votre site d'un côté et vos équipes de l'autre. Nous observons comment l'un agit sur l'autre : signaux faibles, tendances, premiers indices.",
-				"Nous intervenons avant qu'un déséquilibre ne s'installe, puis nous remesurons. Sans promettre de prédire l'avenir : nous le regardons venir.",
+				"Un site performant ne sert à rien si vos équipes sont débordées, et un bon logiciel ne rapporte rien s'il est mal utilisé. Nous relions les deux pour débloquer votre quotidien avant que la surcharge ne s'installe.",
+				"Votre collaborateur dédié ajuste vos outils et vos méthodes au bon moment, puis mesure vos gains chaque mois. Pas de grandes théories : uniquement des actions concrètes qui rapportent.",
 			),
 			'loop'  => array(
-				array( 't' => 'Transformation digitale', 'd' => 'IA, outils, nouveaux usages' ),
-				array( 't' => "Effets sur l'humain", 'd' => 'Charge, repères, engagement' ),
-				array( 't' => 'Signaux faibles', 'd' => 'Les premiers indices' ),
-				array( 't' => 'Intervention ciblée', 'd' => 'Une action, une nouvelle mesure' ),
+				array( 't' => '1. Écoute & Diagnostic', 'd' => 'Identifier vos freins et vos priorités'  ),
+				array( 't' => '2. Plan d’action clair', 'd' => 'Choisir les bons outils et le bon expert' ),
+				array( 't' => '3. Mise en place', 'd' => 'Déployer sans perturber votre activité' ),
+				array( 't' => '4. Suivi mensuel', 'd' => 'Mesurer vos gains et ajuster en continu' ),
 			),
 			'loop_note' => 'Observer · comprendre · intervenir · mesurer · adapter',
 		),
 
 		'method' => array(
-			'label' => 'Méthode',
-			'title' => 'On ne mesure pas pour faire un rapport. On mesure pour savoir où agir.',
+			'label' => 'Notre méthode',
+			'title' => 'On ne mesure pas pour faire un rapport. On mesure pour faire grandir votre activité.',
 			'steps' => array(
-				array( 't' => 'Mesurer', 'd' => 'Nous évaluons ce qui compte : votre site, vos outils, votre organisation, l’énergie de vos équipes.' ),
-				array( 't' => 'Comprendre', 'd' => 'Nous repérons les tendances et les signaux faibles, avant qu’ils ne deviennent des problèmes.' ),
-				array( 't' => 'Intervenir', 'd' => 'Nous déclenchons la réponse adaptée, avec le spécialiste adapté. Rien de plus.' ),
-				array( 't' => 'Adapter', 'd' => 'Nous remesurons, et nous ajustons l’action tant que ce n’est pas réglé.' ),
+				array( 't' => '1. Mesurer', 'd' => 'Nous évaluons l’essentiel : votre site, vos outils, votre organisation et la charge de vos équipes.' ),
+				array( 't' => '2. Comprendre', 'd' => 'Votre collaborateur dédié identifie les vrais blocages avant qu’ils ne vous coûtent du temps ou des clients.' ),
+				array( 't' => '3. Intervenir', 'd' => 'Nous mobilisons le bon spécialiste et mettons en place la solution sur mesure, sans perturber votre quotidien.' ),
+				array( 't' => '4. Adapter', 'd' => 'Nous faisons des points réguliers pour mesurer vos gains et ajuster nos actions en continu.' ),
 			),
-			'demo'  => 'Pendant le diagnostic, nous vous montrons nos outils d’évaluation en situation réelle.',
+			'demo'  => 'Lors de votre diagnostic gratuit de 15 min, nous analysons ensemble votre situation en direct.',
 		),
 
 		'action' => array(
-			'label' => "Capacité d'action",
-			'title' => 'Nous ne nous arrêtons pas au diagnostic.',
-			'text'  => 'Chaque besoin repéré a son spécialiste. Il intervient chez vous, en présentiel ou à distance.',
+			'label' => "Sur le terrain",
+			'title' => 'Nous ne nous arrêtons pas aux conseils : nous agissons à vos côtés.',
+			'text'  => 'Votre collaborateur dédié mobilise le bon spécialiste, sur place ou à distance pour libérer votre temps dès le premier jour.',
 		),
 
 		'about' => array(
 			'label' => 'Qui sommes-nous',
 			'title' => 'Les Man in Back.',
-			'punch' => 'MIB dans votre équipe. L’avance sur vos concurrents.',
-			'text'  => 'On ne nous voit pas. On voit les résultats.',
+			'punch' => 'Votre équipe d’élite en coulisses. Votre longueur d’avance sur le terrain.',
+			'text'  => 'On ne nous voit pas. On voit vos résultats.',
 			'more'  => array(
-				"Nous sommes partis d'un constat : la technologie évolue parfois plus vite que notre capacité collective à nous adapter. Ce qui commence comme une transformation digitale peut devenir, petit à petit, un enjeu humain.",
-				"MIB se place à cette jonction. Plus de 25 métiers du digital : ingénieurs data et réseaux, développeurs web et applicatifs, designers, graphistes, experts en marketing et en communication. Plus de 15 experts en santé, fluidité, bien-être et performance métier.",
-				"Vous avez un interlocuteur. Derrière lui, l'équipe qu'il faut à votre situation.",
+				"La performance de votre entreprise mérite une équipe d’élite, sans la complexité. Les outils numériques devraient alléger votre charge mentale, jamais l’alourdir.",
+				"MIB réunit le meilleur de la technologie et de l'accompagnement humain pour vous faire gagner du temps, libérer votre rentabilité et accélérer votre productivité.",
+				"Un point de contact unique : votre collaborateur dédié pilote les meilleures compétences pour votre activité, avec des points réguliers pour mesurer vos avancées.",
 			),
 		),
 
 		'trust' => array(
-			'label' => 'Confiance',
-			'title' => 'Un cadre clair. Aucune promesse en l’air.',
+			'label' => 'Nos garanties',
+			'title' => 'Un cadre clair et confidentiel. Des résultats mesurés chez vous.',
 			'items' => array(
-				array( 't' => 'Aucune donnée conservée', 'd' => 'Utilisées pour le diagnostic, puis supprimées.' ),
-				array( 't' => 'Anonymat des équipes', 'd' => 'Des tendances, jamais de réponses individuelles.' ),
-				array( 't' => 'Une méthode documentée', 'd' => 'Présentée dès le premier échange.' ),
-				array( 't' => 'Aucun chiffre inventé', 'd' => 'Seuls comptent les résultats mesurés chez vous.' ),
+				array( 't' => 'Confidentialité totale', 'd' => 'Vos données sont utilisées uniquement pour votre diagnostic, puis supprimées.' ),
+				array( 't' => 'Respect de vos équipes', 'd' => 'Nous analysons les tendances globales, jamais les individus.' ),
+				array( 't' => 'Accompagnement transparent', 'd' => 'Vous savez exactement où nous allons dès le premier échange.' ),
+				array( 't' => 'Gains réels et mesurés', 'd' => 'Pas de promesses vagues : nous suivons vos progrès lors de points réguliers.' ),
 			),
 		),
 	),
@@ -131,7 +132,7 @@ return array(
 	'expertises' => array(
 		'performance-humaine' => array(
 			'group' => 'humain',
-			'title' => 'Performance humaine',
+			'title' => 'Performance & Énergie humaine',
 			'tags'  => 'Coaching individuel · Coaching collectif · Préparation physique et mentale · Stress et récupération',
 			'desc'  => 'Coaching individuel et collectif, préparation physique et mentale, ateliers sur le stress et la récupération. Pour les dirigeants comme pour les équipes.',
 			'lead'  => 'Retrouver de l’énergie, de la concentration et une dynamique d’équipe qui tient dans la durée.',
