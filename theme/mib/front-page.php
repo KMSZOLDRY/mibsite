@@ -68,7 +68,7 @@ $mib_x     = mib_cfg( 'expertises' );
 				</li>
 			<?php endforeach; ?>
 		</ol>
-		<figcaption class="loop-note"><span aria-hidden="true">↻</span> Boucle MIB : <?php echo esc_html( $mib_s['loop_note'] ); ?></figcaption>
+		<figcaption class="loop-note"><span aria-hidden="true">↻</span> Dynamique MIB : <?php echo esc_html( $mib_s['loop_note'] ); ?></figcaption>
 	</figure>
 </section>
 
