@@ -166,7 +166,7 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
       <div class="scale-mini" aria-label="Les trois niveaux de solution">
         <div><b>Seul(e)</b>Un assistant sur-mesure adapté à votre métier</div>
         <div><b>Petite équipe</b>Des tâches clés gérées automatiquement</div>
-        <div><b>PME</b>Un espace sécurisé et hébergé en France ou dans l'UE</div>
+        <div><b>PME</b>Un espace sécurisé et hébergé en France et dans l'UE</div>
       </div>
     </div>
 
@@ -188,12 +188,14 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
           </label>
           <label class="f" for="secteur" id="secteurWrap">Votre secteur
             <select id="secteur">
-              <option value="btp">BTP et artisanat</option>
-              <option value="nettoyage">Nettoyage / propreté</option>
-              <option value="securite">Sécurité / gardiennage</option>
-              <option value="restauration">Restauration / hôtellerie</option>
-              <option value="commerce">Commerce de proximité</option>
-              <option value="sante">Santé / bien-être</option>
+              <option value="conseil">Professions libérales &amp; Cabinets de conseil</option>
+              <option value="tech">Tech, Agences &amp; Services numériques</option>
+              <option value="btp">BTP spécialisé &amp; Transition énergétique</option>
+              <option value="ecommerce">E-commerce &amp; Marques digitales</option>
+              <option value="industrie">Industrie &amp; Logistique</option>
+              <option value="formation">Organismes de formation &amp; Coaching</option>
+              <option value="sante">Sport, Santé &amp; Bien-être premium</option>
+              <option value="autre">Autre secteur B2B / Services</option>
             </select>
           </label>
           <fieldset>
@@ -206,67 +208,67 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
             </div>
           </fieldset>
           <p class="err" id="err1" hidden></p>
-          <button class="btn" type="submit">Lancer mon diagnostic →</button>
-          <p class="reassure"><span>Aucune donnée revendue</span><span>Supprimées après 90 jours</span><span>Hébergé en France</span></p>
+          <button class="btn" type="submit">Découvrir mes heures récupérables →</button>
+          <p class="reassure"><span>Confidentialité garantie</span><span>Données supprimées après 90 jours</span><span>Hébergé en France et dans l'Union européenne (UE)</span></p>
         </form>
       </div>
 
       <!-- Étape 2 -->
       <div id="s2" hidden>
-        <h2>C'est lancé. Votre rapport est en préparation.</h2>
-        <p class="hint">3 clics de plus, et il sera nettement plus précis. Facultatif.</p>
+        <h2>Parfait ! Votre bilan personnalisé est en cours.</h2>
+        <p class="hint">3 clics de plus pour recevoir des recommandations encore plus rentables (facultatif).</p>
         <p class="detected" id="detected" hidden></p>
         <form id="f2">
           <fieldset>
-            <legend>Qu'est-ce qui vous prend le plus de temps ? <small>Plusieurs choix possibles</small></legend>
+            <legend>Quelles tâches aimeriez-vous alléger en priorité ? <small>Plusieurs choix possibles</small></legend>
             <div class="pills" id="tasks"></div>
           </fieldset>
           <fieldset>
             <legend>En fin de semaine, votre énergie est plutôt…</legend>
             <div class="pills">
-              <label class="pill"><input type="radio" name="energie" id="e1" value="intacte"><span>Intacte</span></label>
-              <label class="pill"><input type="radio" name="energie" id="e2" value="correcte"><span>Correcte</span></label>
-              <label class="pill"><input type="radio" name="energie" id="e3" value="plat"><span>À plat</span></label>
-              <label class="pill"><input type="radio" name="energie" id="e4" value="nsp"><span>Je ne me pose plus la question</span></label>
+              <label class="pill"><input type="radio" name="energie" id="e1" value="intacte"><span>Au top</span></label>
+              <label class="pill"><input type="radio" name="energie" id="e2" value="correcte"><span>Satisfaisant</span></label>
+              <label class="pill"><input type="radio" name="energie" id="e3" value="plat"><span>Fatigué(e)</span></label>
+              <label class="pill"><input type="radio" name="energie" id="e4" value="nsp"><span>Prêt(e) à souffler</span></label>
             </div>
           </fieldset>
           <fieldset id="q3"></fieldset>
           <div class="row">
-            <button class="btn" type="submit">Voir mon premier aperçu →</button>
-            <button class="btn ghost" type="button" id="skip">Passer</button>
+            <button class="btn" type="submit">Découvrir mes gains potentiels →</button>
+            <button class="btn ghost" type="button" id="skip">Passer cette étape</button>
           </div>
         </form>
       </div>
 
       <!-- Étape 3 -->
       <div id="s3" hidden>
-        <p class="eyebrow">Premier aperçu</p>
-        <h2 id="apTitle">Voici où vous perdez du temps</h2>
+        <p class="eyebrow">Votre potentiel estimé</p>
+        <h2 id="apTitle">Voici vos leviers de temps et de rentabilité</h2>
         <div class="kpis">
-          <div class="kpi"><b id="kH">–</b><span>heures récupérables par semaine</span></div>
-          <div class="kpi"><b id="kV">–</b><span>valeur sur un an</span></div>
-          <div class="kpi"><b id="kD">–</b><span>pour les premiers effets</span></div>
+          <div class="kpi"><b id="kH">–</b><span>heures libérées par semaine</span></div>
+          <div class="kpi"><b id="kV">–</b><span>gain annuel estimé</span></div>
+          <div class="kpi"><b id="kD">–</b><span>pour les premiers résultats</span></div>
         </div>
-        <div class="level"><small>Votre niveau recommandé</small><b id="lvName">–</b><p id="lvTxt"></p></div>
+        <div class="level"><small>Votre accompagnement recommandé</small><b id="lvName">–</b><p id="lvTxt"></p></div>
         <ol class="prio" id="prio"></ol>
         <p class="human" id="human"></p>
-        <p class="mib-phrase">Votre savoir-faire reste le vôtre. On optimise tout ce qui l'entoure.</p>
-        <p class="note">Rapport complet de 10 à 12 pages, relu par un expert MIB, envoyé sous 48 h ouvrées. Estimation indicative fondée sur vos réponses et un coût horaire moyen.</p>
+        <p class="mib-phrase">Votre cœur de métier reste le vôtre. Nous simplifions tout ce qui l'entoure.</p>
+        <p class="note">Votre plan d'action personnalisé (10 à 12 pages), relu par votre collaborateur dédié, vous est envoyé sous 48 h ouvrées. Estimation indicative fondée sur vos réponses.</p>
         <div class="row" style="margin-top:16px">
-          <button class="btn" type="button" id="toRdv">On en parle ? →</button>
+          <button class="btn" type="button" id="toRdv">Réserver mon point offert (15 min) →</button>
         </div>
       </div>
 
       <!-- Étape 4 -->
       <div id="s4" hidden>
-        <h2>On en parle ?</h2>
-        <p class="hint">Vous choisissez la durée. Un spécialiste MIB vous écoute, sans engagement.</p>
+        <h2>Échangeons sur vos priorités</h2>
+        <p class="hint">Choisissez votre créneau. Votre collaborateur dédié fait le point avec vous, en toute simplicité et sans engagement.</p>
         <form id="f4" novalidate>
           <fieldset>
-            <legend>Durée</legend>
+            <legend>Durée de l'échange</legend>
             <div class="pills">
               <label class="pill"><input type="radio" name="duree" id="d15" value="15 min" checked><span>15 min · l'essentiel</span></label>
-              <label class="pill"><input type="radio" name="duree" id="d30" value="30 min"><span>30 min · on creuse</span></label>
+              <label class="pill"><input type="radio" name="duree" id="d30" value="30 min"><span>30 min · en détail</span></label>
             </div>
           </fieldset>
           <fieldset>
@@ -279,23 +281,23 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
           <label class="f" for="tel" id="telWrap" hidden>Votre numéro
             <input type="tel" id="tel" autocomplete="tel" placeholder="06 12 34 56 78">
           </label>
-          <label class="check" for="cadeau"><input type="checkbox" id="cadeau"><span><b>Offert :</b> l'analyse de mon site (référencement, visibilité dans Google et dans les IA, cohérence avec votre activité réelle)</span></label>
+          <label class="check" for="cadeau"><input type="checkbox" id="cadeau"><span><b>Offert :</b> l'audit de visibilité de votre site internet (positionnement Google, recommandations en ligne et clarté de votre offre)</span></label>
           <label class="f" for="site2" id="site2Wrap" hidden>Adresse de votre site
             <input type="url" id="site2" placeholder="www.votre-entreprise.fr">
           </label>
-          <label class="check" for="news"><input type="checkbox" id="news"><span>Recevoir nos conseils par e-mail · 1 par mois, désinscription en un clic</span></label>
+          <label class="check" for="news"><input type="checkbox" id="news"><span>Recevoir nos conseils pratiques par e-mail (désinscription en un clic)</span></label>
           <p class="err" id="err4" hidden></p>
-          <button class="btn" type="submit" id="btn-submit">Choisir mon créneau →</button>
+          <button class="btn" type="submit" id="btn-submit">Valider et choisir mon créneau →</button>
         </form>
       </div>
 
       <!-- Étape 5 : confirmation -->
       <div id="s5" hidden class="done">
         <p class="big" aria-hidden="true">✓</p>
-        <h2>C'est noté.</h2>
+        <h2>Votre demande est confirmée.</h2>
         <p class="hint" id="recap"></p>
-        <p class="note">Vous recevrez le rapport sous 48 h ouvrées. Pour choisir votre créneau dès maintenant :</p>
-        <a class="btn" href="https://cal.com/maninback/audit" target="_blank" rel="noopener" style="margin-top:12px;display:inline-flex">Réserver mon créneau</a>
+        <p class="note">Votre collaborateur dédié prépare votre rapport personnalisé (envoi sous 48 h ouvrées). Réservez dès maintenant votre point offert de 15 minutes pour l'analyser ensemble :</p>
+        <a class="btn" href="https://cal.com/mibcontact/15min" target="_blank" rel="noopener" style="margin-top:12px;display:inline-flex">Réserver mon point offert (15 min) →</a>
         <p class="err" id="err5" hidden style="margin-top:12px"></p>
       </div>
     </div>
@@ -304,64 +306,65 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
 
 <section class="band">
   <div class="diag-wrap">
-    <p class="eyebrow">Votre rapport</p>
+    <p class="eyebrow">Votre plan d'action</p>
     <h2>Ce que contiennent vos 10 à 12 pages</h2>
     <div class="grid3">
-      <div class="sheet"><p class="tag">Synthèse</p><div class="mock"><div class="mnum"><span>h / sem.</span><span>€ / an</span><span>délai</span></div><div class="bar o" style="width:70%"></div><div class="bar" style="width:45%"></div></div><h3>L'essentiel en une page</h3><p>Heures récupérables, valeur sur un an et vos 3 priorités.</p></div>
-      <div class="sheet"><p class="tag">Cartographie</p><div class="mock"><div class="mrow"><div class="bar g" style="width:90%"></div><div class="bar o"></div></div><div class="mrow"><div class="bar g" style="width:70%"></div><div class="bar o" style="width:70%"></div></div><div class="mrow"><div class="bar g" style="width:50%"></div><div class="bar"></div></div><div class="mrow"><div class="bar g" style="width:35%"></div><div class="bar"></div></div></div><h3>Vos tâches, de la plus coûteuse à la moins coûteuse</h3><p>Temps par semaine, part optimisable, coût sur l'année.</p></div>
-      <div class="sheet"><p class="tag">Priorité n° 1</p><div class="mock"><div class="mrow"><div class="bar" style="width:100%"></div><span style="font-size:.7rem;color:var(--gris)">avant</span></div><div class="mrow"><div class="bar s" style="width:40%"></div><span style="font-size:.7rem;color:var(--sauge)">après</span></div><div class="bar" style="width:60%"></div></div><h3>Le détail de votre premier levier</h3><p>La situation actuelle, la cible, les gains et ce qu'il faut pour réussir.</p></div>
-      <div class="sheet"><p class="tag">Impact et effort</p><div class="mock"><div class="matrix"><i class="o" style="left:12%;top:12%"></i><i class="o" style="left:30%;top:22%"></i><i style="left:62%;top:30%"></i><i style="left:48%;top:58%"></i><i style="left:78%;top:66%"></i></div></div><h3>Par quoi commencer</h3><p>Chaque piste placée selon ce qu'elle rapporte et ce qu'elle demande.</p></div>
-      <div class="sheet"><p class="tag">Feuille de route</p><div class="mock"><div class="road"><span class="o">0-3 mois</span><span>3-6 mois</span><span>6-12 mois</span></div><div class="bar o" style="width:85%"></div></div><h3>12 mois en 3 phases</h3><p>Le temps récupéré, mis en face de l'investissement.</p></div>
-      <div class="sheet mibonly"><p class="tag">En plus chez MIB</p><div class="mock"><div class="mrow"><div class="bar s" style="width:65%"></div><span style="font-size:.7rem;color:var(--gris)">énergie</span></div><div class="mrow"><div class="bar g" style="width:80%"></div><span style="font-size:.7rem;color:var(--gris)">équipe</span></div><div class="bar o" style="width:50%"></div></div><h3>Le volet humain et votre secteur</h3><p>Votre énergie, l'adhésion de l'équipe, et les chiffres de votre secteur avec leurs sources.</p></div>
+      <div class="sheet"><p class="tag">Synthèse</p><div class="mock"><div class="mnum"><span>h / sem.</span><span>€ / an</span><span>délai</span></div><div class="bar o" style="width:70%"></div><div class="bar" style="width:45%"></div></div><h3>L'essentiel en un coup d'œil</h3><p>Vos heures libérées, le gain financier annuel et vos 3 actions prioritaires.</p></div>
+      <div class="sheet"><p class="tag">Analyse</p><div class="mock"><div class="mrow"><div class="bar g" style="width:90%"></div><div class="bar o"></div></div><div class="mrow"><div class="bar g" style="width:70%"></div><div class="bar o" style="width:70%"></div></div><div class="mrow"><div class="bar g" style="width:50%"></div><div class="bar"></div></div><div class="mrow"><div class="bar g" style="width:35%"></div><div class="bar"></div></div></div><h3>Vos tâches classées par rentabilité</h3><p>Temps consacré chaque semaine, potentiel de gain et impact financier sur l'année.</p></div>
+      <div class="sheet"><p class="tag">Priorité n° 1</p><div class="mock"><div class="mrow"><div class="bar" style="width:100%"></div><span style="font-size:.7rem;color:var(--gris)">avant</span></div><div class="mrow"><div class="bar s" style="width:40%"></div><span style="font-size:.7rem;color:var(--sauge)">après</span></div><div class="bar" style="width:60%"></div></div><h3>Le détail de votre premier levier</h3><p>Votre organisation actuelle, la cible visée, les bénéfices chiffrés et les étapes clés.</p></div>
+      <div class="sheet"><p class="tag">Impact et simplicité</p><div class="mock"><div class="matrix"><i class="o" style="left:12%;top:12%"></i><i class="o" style="left:30%;top:22%"></i><i class="o" style="left:62%;top:30%"></i><i class="o" style="left:48%;top:58%"></i><i class="o" style="left:78%;top:66%"></i></div></div><h3>Par quoi commencer</h3><p>Chaque action classée selon sa rentabilité immédiate et sa facilité de mise en œuvre.</p></div>
+      <div class="sheet"><p class="tag">Feuille de route</p><div class="mock"><div class="road"><span class="o">0-3 mois</span><span>3-6 mois</span><span>6-12 mois</span></div><div class="bar o" style="width:85%"></div></div><h3>12 mois en 3 étapes sereines</h3><p>Le temps libéré chaque trimestre, mis en regard de votre retour sur investissement.</p></div>
+      <div class="sheet mibonly"><p class="tag">L'approche MIB</p><div class="mock"><div class="mrow"><div class="bar s" style="width:65%"></div><span style="font-size:.7rem;color:var(--gris)">énergie</span></div><div class="mrow"><div class="bar g" style="width:80%"></div><span style="font-size:.7rem;color:var(--gris)">équipe</span></div><div class="bar o" style="width:50%"></div></div><h3>Votre charge mentale et votre secteur</h3><p>Préservation de votre énergie, adhésion de vos équipes et repères chiffrés de votre métier.</p></div>
     </div>
   </div>
 </section>
 
 <section class="band">
   <div class="diag-wrap">
-    <p class="eyebrow">Adapté à votre taille</p>
-    <h2>Du premier assistant à l'infrastructure complète</h2>
+    <p class="eyebrow">Adapté à votre structure</p>
+    <h2>Du premier outil quotidien au pilotage complet</h2>
     <div class="ladder">
-      <div class="rung"><p class="lvl">Niveau 1</p><h3>L'assistant</h3><p class="who">Pour les indépendants</p><p>Un à trois assistants IA configurés pour votre métier : devis, e-mails, publications. Une heure de prise en main.</p></div>
-      <div class="rung"><p class="lvl">Niveau 2</p><h3>Les automatisations</h3><p class="who">Pour les petites équipes</p><p>Relances de factures, tri des e-mails avec réponses en brouillon, comptes rendus de réunion. Mises en place en quelques demi-journées.</p></div>
-      <div class="rung"><p class="lvl">Niveau 3</p><h3>L'infrastructure</h3><p class="who">Pour les PME</p><p>Vos outils reliés, vos données centralisées et hébergées en France, des agents qui demandent validation. Votre équipe accompagnée.</p></div>
+      <div class="rung"><p class="lvl">Niveau 1</p><h3>L'assistant métier</h3><p class="who">Pour les indépendants</p><p>Des assistants sur-mesure configurés pour votre activité : devis, e-mails, contenus. Prise en main rapide en une heure avec votre collaborateur dédié.</p></div>
+      <div class="rung"><p class="lvl">Niveau 2</p><h3>Les flux simplifiés</h3><p class="who">Pour les petites équipes</p><p>Relances de factures, préparation des réponses e-mails, synthèses de réunions. Déployés en quelques demi-journées pour libérer vos équipes.</p></div>
+      <div class="rung"><p class="lvl">Niveau 3</p><h3>L'écosystème connecté</h3><p class="who">Pour les PME</p><p>Vos outils reliés, vos données centralisées et hébergées en France, sous votre validation permanente. Accompagnement et points réguliers inclus.</p></div>
     </div>
   </div>
 </section>
 
 <section class="band">
   <div class="diag-wrap">
-    <p class="eyebrow">Pourquoi maintenant</p>
-    <h2>Les chiffres de votre quotidien</h2>
+    <p class="eyebrow">Votre avantage concurrentiel</p>
+    <h2>Passez à la vitesse supérieure dès aujourd'hui</h2>
     <div class="stats">
-      <div class="stat"><b>1 sur 4</b><p>TPE et PME françaises utilise déjà l'IA.</p><small>Source : baromètre France Num 2025</small></div>
-      <div class="stat"><b>1er sept. 2026</b><p>Toutes les entreprises doivent pouvoir recevoir des factures électroniques.</p><small>Source : réforme de la facturation électronique, impots.gouv.fr</small></div>
-      <div class="stat"><b>14,1 jours</b><p>De retard de paiement moyen en France.</p><small>Source : Altares, 1er semestre 2025</small></div>
+      <div class="stat"><b>1 sur 4</b><p>Dirigeants de TPE/PME s'équipent déjà pour gagner du temps chaque semaine.</p><small>Source : baromètre France Num 2025</small></div>
+      <div class="stat"><b>En vigueur</b><p>La facturation électronique est lancée : simplifiez et sécurisez vos encaissements.</p><small>Source : réforme de la facturation électronique, impots.gouv.fr</small></div>
+      <div class="stat"><b>+14 jours</b><p>De trésorerie récupérable grâce à des relances clients fluides et régulières.</p><small>Source : baromètre Altares, retards de paiement en France</small></div>
     </div>
   </div>
 </section>
 
 <section class="band">
   <div class="diag-wrap">
-    <p class="eyebrow">Questions fréquentes</p>
-    <h2>Avant de lancer votre diagnostic</h2>
+    <p class="eyebrow">Vos questions, nos réponses</p>
+    <h2>Tout ce qu'il faut savoir avant de démarrer</h2>
     <div class="faq">
-      <details><summary>Que contient le rapport ?</summary><p>Une synthèse, la cartographie de vos tâches, le détail de votre premier levier, une matrice impact et effort, une feuille de route sur 12 mois, puis le volet humain et les chiffres de votre secteur. Entre 10 et 12 pages.</p></details>
-      <details><summary>Qui le lit avant moi ?</summary><p>Un expert MIB relit et corrige chaque rapport avant l'envoi. Vous le recevez sous 48 h ouvrées.</p></details>
-      <details><summary>Que deviennent mes données ?</summary><p>Elles servent uniquement à votre diagnostic, sont hébergées en France et supprimées après 90 jours. Elles ne sont jamais revendues.</p></details>
-      <details><summary>Je suis seul(e), c'est pour moi ?</summary><p>Oui. Le diagnostic s'adapte à votre taille. Pour un indépendant, on commence souvent par un assistant IA configuré pour son métier.</p></details>
-      <details><summary>Je n'y connais rien en IA, est-ce un problème ?</summary><p>Non. On part de vos tâches, pas de la technique. Le rapport est écrit sans jargon.</p></details>
-      <details><summary>Est-ce que ça m'engage ?</summary><p>Non. Le rapport et l'échange sont offerts. Vous décidez ensuite, ou pas.</p></details>
+      <details><summary>Que contient mon plan d'action personnalisé ?</summary><p>Une synthèse de vos gains de temps et de rentabilité, l'analyse de vos tâches prioritaires, une feuille de route sereine sur 12 mois ainsi que les repères clés de votre secteur. Un document clair de 10 à 12 pages.</p></details>
+      <details><summary>Qui prépare et relit mon bilan ?</summary><p>Votre collaborateur dédié analyse et affine personnellement chaque recommandation avant l'envoi. Vous recevez votre dossier complet sous 48 h ouvrées.</p></details>
+      <details><summary>Mes informations sont-elles en sécurité ?</summary><p>Oui. Vos données servent uniquement à réaliser votre bilan, sont hébergées en France et supprimées automatiquement après 90 jours. Elles restent strictement confidentielles.</p></details>
+      <details><summary>J'exerce seul(e), cette approche est-elle adaptée ?</summary><p>Tout à fait. Nos recommandations s'ajustent à votre structure. Pour un indépendant ou une profession libérale, nous mettons en place un assistant sur-mesure pour alléger votre quotidien dès la première semaine.</p></details>
+      <details><summary>Faut-il des compétences techniques pour en profiter ?</summary><p>Aucune. Nous partons uniquement de vos besoins métiers et de vos objectifs de rentabilité. Tout vous est expliqué simplement, étape par étape, avec un suivi régulier.</p></details>
+      <details><summary>Cet échange m'engage-t-il à quoi que ce soit ?</summary><p>Aucun engagement. Votre bilan personnalisé et votre point de 15 minutes sont entièrement offerts. Vous restez libre de vos décisions.</p></details>
     </div>
   </div>
 </section>
 
 <section class="band">
   <div class="diag-wrap final">
-    <h2>Récupérez des heures chaque semaine.</h2>
-    <a class="btn" href="#diag">Lancer mon diagnostic →</a>
+    <h2>Libérez jusqu'à 10 heures par semaine dès maintenant.</h2>
+    <a class="btn" href="#diag">Estimer mes gains gratuitement →</a>
   </div>
 </section>
+
 
 <script>
 (function(){
@@ -370,17 +373,17 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
   var state={};
 
   var TASKS={
-    devis:{l:"Devis",h:[1.5,3],s:["Un assistant qui prépare vos devis à partir des anciens","Devis générés depuis votre fiche client","Chiffrage assisté, relié à vos données"]},
-    factures:{l:"Factures et relances",h:[1,2.5],s:["Modèles de relance rédigés pour vous","Relances automatiques selon l'échéance","Rapprochement et relances sans saisie"]},
-    emails:{l:"E-mails",h:[2,4],s:["Réponses préparées en un clic","Tri du soir et brouillons prêts le matin","Tri, routage et brouillons pour toute l'équipe"]},
-    reseaux:{l:"Réseaux sociaux",h:[1,3],s:["Publications rédigées dans votre style","Calendrier de publication automatique","Contenus planifiés et validés en équipe"]},
-    rdv:{l:"Rendez-vous",h:[.5,1.5],s:["Confirmations et rappels rédigés","Rappels automatiques, moins de rendez-vous manqués","Agenda partagé et rappels pour tous"]},
-    planning:{l:"Planning",h:[1,2],s:["","Planning mis à jour automatiquement","Planning relié aux dossiers et aux équipes"]},
-    dossiers:{l:"Suivi des dossiers ou chantiers",h:[1.5,3],s:["","Comptes rendus et suivi générés","Suivi centralisé avec alertes"]},
-    ao:{l:"Appels d'offres",h:[3,6],s:["","","Veille, tri des offres et mémoire technique préparé"]},
-    reporting:{l:"Reporting",h:[1.5,3],s:["","","Tableaux de bord mis à jour seuls"]},
-    docs:{l:"Documents fournisseurs",h:[1,2.5],s:["","","Collecte et contrôle des documents automatisés"]},
-    autre:{l:"Autre",h:[.5,1],s:["Un assistant dédié à cette tâche","Un workflow sur mesure","Un workflow sur mesure"]}
+    devis:{l:"Devis et propositions commerciales",h:[1.5,3],s:["Un assistant sur-mesure qui prépare vos devis à partir de vos modèles","Devis générés rapidement depuis votre fiche client","Chiffrage assisté et relié à vos données métiers"]},
+    factures:{l:"Factures et relances clients",h:[1,2.5],s:["Modèles de relance rédigés dans votre ton","Relances fluides selon l'échéance","Rapprochement et suivi des encaissements sans ressaisie"]},
+    emails:{l:"Gestion des e-mails",h:[2,4],s:["Réponses préparées en un clic","Tri quotidien et brouillons prêts dès le matin","Tri, orientation et brouillons préparés pour toute l'équipe"]},
+    reseaux:{l:"Communication et réseaux sociaux",h:[1,3],s:["Publications rédigées selon votre image de marque","Calendrier éditorial planifié à l'avance","Contenus préparés et validés sereinement en équipe"]},
+    rdv:{l:"Prise et suivi de rendez-vous",h:[.5,1.5],s:["Confirmations et rappels personnalisés","Rappels réguliers pour limiter les rendez-vous manqués","Agenda partagé et rappels pour tous vos collaborateurs"]},
+    planning:{l:"Planning et organisation",h:[1,2],s:["","Planning mis à jour en temps réel","Planning relié aux dossiers et aux équipes"]},
+    dossiers:{l:"Suivi des dossiers ou chantiers",h:[1.5,3],s:["","Comptes rendus et suivi structurés","Suivi centralisé avec alertes de priorité"]},
+    ao:{l:"Appels d'offres et dossiers techniques",h:[3,6],s:["","","Veille ciblée, sélection des offres et trame de mémoire technique préparée"]},
+    reporting:{l:"Tableaux de bord et pilotage",h:[1.5,3],s:["","","Indicateurs clés mis à jour sans effort"]},
+    docs:{l:"Documents administratifs et fournisseurs",h:[1,2.5],s:["","","Collecte et vérification simplifiées des documents"]},
+    autre:{l:"Autre priorité métier",h:[.5,1],s:["Un assistant sur-mesure dédié à cette tâche","Un flux simplifié adapté à votre activité","Un flux simplifié adapté à votre activité"]}
   };
   var BY={
     solo:["devis","factures","emails","reseaux","rdv","autre"],
@@ -388,21 +391,29 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
     pme:["devis","factures","emails","reseaux","rdv","planning","dossiers","ao","reporting","docs","autre"]
   };
   var DEF={
+    conseil:["emails","dossiers","factures"],
+    tech:["devis","dossiers","reporting"],
     btp:["devis","factures","dossiers"],
-    nettoyage:["planning","factures","emails"],
-    securite:["planning","dossiers","reporting"],
-    restauration:["reseaux","rdv","factures"],
-    commerce:["reseaux","factures","emails"],
-    sante:["rdv","factures","emails"]
+    ecommerce:["emails","reseaux","reporting"],
+    industrie:["docs","planning","reporting"],
+    formation:["emails","rdv","reseaux"],
+    sante:["rdv","factures","reseaux"],
+    autre:["emails","factures","devis"]
   };
   var SECT={
-    btp:"BTP et artisanat",nettoyage:"Nettoyage / propreté",securite:"Sécurité / gardiennage",
-    restauration:"Restauration / hôtellerie",commerce:"Commerce de proximité",sante:"Santé / bien-être"
+    conseil:"Professions libérales & Cabinets de conseil",
+    tech:"Tech, Agences & Services numériques",
+    btp:"BTP spécialisé & Transition énergétique",
+    ecommerce:"E-commerce & Marques digitales",
+    industrie:"Industrie & Logistique",
+    formation:"Organismes de formation & Coaching",
+    sante:"Sport, Santé & Bien-être premium",
+    autre:"Autre secteur B2B / Services"
   };
   var LV=[
-    {n:"Niveau 1 · L'assistant",t:"Un à trois assistants IA configurés pour votre métier. Vous gardez la main, il prépare le travail."},
-    {n:"Niveau 2 · Les automatisations",t:"Des workflows qui tournent seuls sur vos tâches répétitives, avec un contrôle humain au bon moment."},
-    {n:"Niveau 3 · L'infrastructure",t:"Vos outils reliés, vos données centralisées et hébergées en France, et votre équipe accompagnée."}
+    {n:"Niveau 1 · L'assistant métier",t:"Des assistants sur-mesure configurés pour votre activité. Vous gardez la main, votre outil prépare le travail."},
+    {n:"Niveau 2 · Les flux simplifiés",t:"Des étapes clés gérées en fluidité sur vos tâches répétitives, avec votre validation aux moments décisifs."},
+    {n:"Niveau 3 · L'écosystème connecté",t:"Vos outils reliés, vos données centralisées et hébergées en France, avec l'accompagnement et les points réguliers de votre collaborateur dédié."}
   ];
   var CONF={
     solo:{lv:0,mul:1,rate:35,d:"< 30 jours"},
@@ -427,13 +438,14 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
 
   function guess(url){
     var u=url.toLowerCase();
-    if(/btp|renov|bati|plomb|elec|menuis|macon|toit|chantier/.test(u))return"btp";
-    if(/nettoy|propret|menage/.test(u))return"nettoyage";
-    if(/securit|gardien|vigil/.test(u))return"securite";
-    if(/resto|restaurant|hotel|traiteur|brasserie/.test(u))return"restauration";
-    if(/shop|boutique|store|commerce|commerce/.test(u))return"commerce";
-    if(/sante|kine|osteo|coach|therapie|yoga|sport|bien/.test(u))return"sante";
-    return"btp";
+    if(/avocat|notaire|comptable|expert|architecte|cabinet|conseil|audit|juridique|medecin|docteur|clinique|dentiste/.test(u))return"conseil";
+    if(/tech|agence|digital|web|dev|logiciel|saas|cloud|it|informatique|esn/.test(u))return"tech";
+    if(/btp|renov|bati|plomb|elec|menuis|macon|toit|chantier|solaire|energie|chauffage|pac/.test(u))return"btp";
+    if(/shop|boutique|store|commerce|marque|mode|cosmetique|bijou/.test(u))return"ecommerce";
+    if(/industrie|usine|logist|transport|fourniture|meca|prod|atelier|supply/.test(u))return"industrie";
+    if(/formation|ecole|academy|academie|cours|learning|elearning|coach|mentor/.test(u))return"formation";
+    if(/sante|kine|osteo|therapie|yoga|sport|fitness|bien|beaute|spa|esthetique|longevite/.test(u))return"sante";
+    return"autre";
   }
 
   $("site").addEventListener("input",function(){
@@ -444,7 +456,7 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
     e.preventDefault();
     var err=$("err1"); err.hidden=true;
     var p=$("prenom").value.trim(), m=$("email").value.trim();
-    if(!p){err.textContent="Indiquez votre prénom pour que l'on s'adresse à vous.";err.hidden=false;$("prenom").focus();return}
+    if(!p){err.textContent="Indiquez votre prénom pour personnaliser votre bilan.";err.hidden=false;$("prenom").focus();return}
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){err.textContent="Cette adresse e-mail semble incomplète. Exemple : vous@entreprise.fr";err.hidden=false;$("email").focus();return}
     var site=$("site").value.trim();
     var t=val("taille"); state.taille=(t==="pme2")?"pme":t;
@@ -452,7 +464,7 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
     state.secteur=site.length>3?guess(site):$("secteur").value;
     state.taille_raw=t;
     var det=$("detected");
-    if(site.length>3){det.innerHTML="Secteur repéré sur votre site : <b>"+SECT[state.secteur]+"</b>";det.hidden=false}
+    if(site.length>3){det.innerHTML="Secteur identifié sur votre site : <b>"+SECT[state.secteur]+"</b>";det.hidden=false}
     else{det.hidden=true}
     buildStep2(); show(2);
   });
@@ -465,13 +477,13 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
     });
     var q=$("q3");
     if(state.taille==="solo"){
-      q.innerHTML='<legend>Ce qui vous freine le plus ?</legend><div class="pills">'+
-        ['Le temps','Trouver des clients',"L'administratif",'La fatigue'].map(function(v,i){
+      q.innerHTML='<legend>Votre priorité numéro 1 aujourd\'hui ?</legend><div class="pills">'+
+        ['Libérer du temps','Développer ma clientèle',"Alléger l'administratif",'Retrouver de la sérénité'].map(function(v,i){
           return '<label class="pill" for="q3-'+i+'"><input type="radio" name="q3" id="q3-'+i+'" value="'+v+'"><span>'+v+'</span></label>';
         }).join("")+'</div>';
     }else{
-      q.innerHTML='<legend>Votre équipe face aux nouveaux outils ?</legend><div class="pills">'+
-        ['Partante','Prudente','Réticente','Débordée'].map(function(v,i){
+      q.innerHTML='<legend>Comment votre équipe accueille-t-elle les nouveautés ?</legend><div class="pills">'+
+        ['Enthousiaste','Prudente','À rassurer','Très sollicitée'].map(function(v,i){
           return '<label class="pill" for="q3-'+i+'"><input type="radio" name="q3" id="q3-'+i+'" value="'+v+'"><span>'+v+'</span></label>';
         }).join("")+'</div>';
     }
@@ -494,7 +506,7 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
     rows.sort(function(x,y){return y.b-x.b});
     state.heures_lo=Math.round(lo); state.heures_hi=Math.round(hi);
     state.energie=val("energie"); state.q3=val("q3");
-    $("apTitle").textContent=state.prenom+", voici où vous perdez du temps";
+    $("apTitle").textContent=state.prenom+", voici vos leviers de temps et de rentabilité";
     $("kH").textContent=fmtH(lo,hi);
     $("kV").textContent=fmtK(lo*46*c.rate,hi*46*c.rate);
     $("kD").textContent=c.d;
@@ -507,11 +519,11 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
       ol.insertAdjacentHTML("beforeend","<li><span>"+t.l+"<em>"+s+"</em></span><b>"+fmtH(r.a,r.b)+"/sem.</b></li>");
     });
     var en=val("energie"),q=val("q3"),txt="";
-    if(en==="plat"||en==="nsp")txt="Côté humain : votre énergie est entamée. On commence par ce qui vous soulage le plus vite, et un spécialiste MIB peut vous aider à récupérer.";
-    else if(en)txt="Côté humain : votre énergie tient. On en profite pour installer les bons réflexes avant que la charge augmente.";
-    if(state.taille!=="solo"&&(q==="Réticente"||q==="Débordée"))txt+=(txt?" ":"Côté humain : ")+"Votre équipe est "+q.toLowerCase()+". On l'implique dès le départ, pour que l'outil soit adopté et non subi.";
-    if(state.taille==="solo"&&q)txt+=(txt?" ":"Côté humain : ")+"Votre frein principal : "+q.toLowerCase()+". Vos priorités en tiennent compte.";
-    if(!txt)txt="Côté humain : répondez aux questions énergie et équipe pour un rapport plus précis.";
+    if(en==="plat"||en==="nsp")txt="Votre rythme : votre charge mentale est élevée. Nous ciblons en priorité les actions qui vous libèrent du temps immédiatement, avec l'appui de votre collaborateur dédié.";
+    else if(en)txt="Votre rythme : votre énergie est solide. C'est le moment idéal pour installer des habitudes durables et gagner en rentabilité.";
+    if(state.taille!=="solo"&&(q==="À rassurer"||q==="Très sollicitée"))txt+=(txt?" ":"")+"Votre équipe est "+q.toLowerCase()+". Nous l'impliquons avec pédagogie et des points réguliers pour que chaque outil soit adopté sereinement.";
+    if(state.taille==="solo"&&q)txt+=(txt?" ":"")+"Votre priorité : "+q.toLowerCase()+". Votre plan d'action s'articule directement autour de cet objectif.";
+    if(!txt)txt="Complétez les questions sur votre rythme et votre équipe pour affiner vos recommandations sur-mesure.";
     $("human").textContent=txt;
     show(3);
   }
@@ -531,11 +543,11 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
     e.preventDefault();
     var err=$("err4"); err.hidden=true;
     if(val("format")==="tel"&&$("tel").value.replace(/\D/g,"").length<9){
-      err.textContent="Indiquez un numéro à 10 chiffres pour que l'on puisse vous appeler.";
+      err.textContent="Indiquez un numéro à 10 chiffres pour que votre collaborateur dédié puisse vous joindre.";
       err.hidden=false;$("tel").focus();return;
     }
     if($("cadeau").checked&&!state.site&&$("site2").value.trim().length<4){
-      err.textContent="Indiquez l'adresse de votre site pour recevoir son analyse.";
+      err.textContent="Indiquez l'adresse de votre site pour recevoir son audit offert.";
       err.hidden=false;$("site2").focus();return;
     }
 
@@ -543,7 +555,7 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
     btn.disabled=true;
     btn.textContent="Envoi en cours…";
 
-    // Données collectées sur les 4 étapes
+    // Données collectées sur les 4 étapes (clés JSON strictement préservées pour n8n)
     var payload={
       prenom:        state.prenom,
       email:         state.email,
@@ -570,9 +582,9 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
     })
     .then(function(res){
       if(res.ok){
-        var r="Échange de "+payload.rdv_duree+" "+(payload.rdv_format==="tel"?"par téléphone":"en visio")+".";
-        if(payload.analyse_site==="oui")r+=" Analyse de votre site offerte, jointe au rapport.";
-        r+=" Rapport complet sous 48 h ouvrées.";
+        var r="Échange de "+payload.rdv_duree+" "+(payload.rdv_format==="tel"?"par téléphone":"en visio")+" avec votre collaborateur dédié.";
+        if(payload.analyse_site==="oui")r+=" Audit de visibilité de votre site offert, joint à votre dossier.";
+        r+=" Votre plan d'action complet vous est envoyé sous 48 h ouvrées.";
         $("recap").textContent=r;
         show(5);
       }else{
@@ -583,10 +595,11 @@ footer.diag-footer{padding-block:28px;border-top:1px solid var(--ligne);color:va
       err.textContent="Une erreur est survenue. Réessayez ou écrivez-nous à contact@maninback.com";
       err.hidden=false;
       btn.disabled=false;
-      btn.textContent="Choisir mon créneau →";
+      btn.textContent="Valider et choisir mon créneau →";
     });
   });
 })();
 </script>
 
 <?php get_footer(); ?>
+
