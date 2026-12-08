@@ -16,7 +16,7 @@ $mib_x     = mib_cfg( 'expertises' );
 
 <section class="hero beam" aria-labelledby="titre-hero">
 	<div class="wrap hero-inner">
-		<p class="label label--sage">Humain × Digital</p>
+		<p class="label label--sage">Humain & Digital</p>
 		<h1 id="titre-hero" class="hero-title">
 			<?php
 			$mib_parts = preg_split( '/(?<=\.)\s+/u', $mib_brand['promise'] );
