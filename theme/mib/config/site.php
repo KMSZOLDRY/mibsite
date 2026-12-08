@@ -18,10 +18,10 @@ return array(
 		'long_name'   => 'Manager in Business',
 		'promise'     => 'Voir plus tôt. Comprendre plus vite. Agir au bon endroit.',
 		'signature'   => array( "Gagnez en temps, en sérénité", 'et en rentabilité chaque mois.' ),
-		'description' => "MIB aligne vos outils numériques et l'organisation de vos équipes pour libérer votre temps, fluidifier votre quotidien et sécuriser votre croissance.",
-		'hero_lead'   => 'Un collaborateur dédié et les meilleurs spécialistes à vos côtés pour alléger votre charge mentale, attirer des clients et développer votre activité.',
+		'description' => "MIB simplifie votre organisation et vos outils quotidiens pour libérer vos heures, fluidifier votre activité et accroître votre rentabilité.",
+		'hero_lead'   => 'Un collaborateur dédié à vos côtés avec des points réguliers pour alléger votre charge mentale, attirer de nouveaux clients et développer votre chiffre d\'affaires.',
 		'email'       => 'contact@managerinbusiness.com',
-		'cal_url'     => 'https://cal.com/maninback/audit',
+		'cal_url'     => 'https://cal.com/mibcontact/15min',
 		'city'        => 'Toulouse',
 		'postal_code' => '31200',
 		'country'     => 'FR',
@@ -30,7 +30,7 @@ return array(
 	// Appel à l'action unique du site.
 	'cta' => array(
 		'label' => 'Réserver mon diagnostic gratuit',
-		'note'  => '15 min · gratuit · sans engagement',
+		'note'  => '15 min · offert · sans engagement',
 	),
 
 	/*
