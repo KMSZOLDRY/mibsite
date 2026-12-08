@@ -1,6 +1,6 @@
-# MIB — maninback.com
+# MIB — managerinbusiness.com
 
-Site de MIB — Man in Back, système d'anticipation et d'intervention Humain × Digital. WordPress « CMS Green » : thème sur mesure, zéro image, zéro dépendance tierce, budget 150 Ko par page.
+Site de MIB — Manager in Business, système d'anticipation et d'intervention Humain × Digital. WordPress « CMS Green » : thème sur mesure, zéro image, zéro dépendance tierce, budget 150 Ko par page.
 
 ## Structure
 
