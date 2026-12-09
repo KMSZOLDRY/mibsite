@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Attirer plus de clients qualifiés | Manager In Business</title>
-<meta name="description" content="Votre site ne vous apporte pas assez de clients qualifiés ? MIB identifie ce qui bloque la conversion — message flou, offre peu lisible, absence de crédibilité — et met en place ce qui génère des demandes de devis.">
+<meta name="description" content="Votre site n'attire pas assez de clients qualifiés ? MIB clarifie votre offre pour générer des devis, libérer du temps et renforcer votre rentabilité.">
 <meta property="og:title" content="Attirer plus de clients qualifiés | Manager In Business">
-<meta property="og:description" content="Votre site ne vous apporte pas assez de clients qualifiés ? MIB identifie ce qui bloque la conversion et met en place ce qui génère des demandes de devis concrètes.">
+<meta property="og:description" content="Votre site n'attire pas assez de clients qualifiés ? MIB clarifie votre offre pour générer des devis, libérer du temps et renforcer votre rentabilité.">
 <meta property="og:type" content="article">
 <link rel="canonical" href="https://managerinbusiness.com/attirer-plus-de-clients-qualifies/">
 <style>
@@ -188,6 +188,14 @@ button{cursor:pointer;border:0;background:transparent;font:inherit}
 .footer-legal a{color:var(--faint);transition:color var(--fast)}
 .footer-legal a:hover{color:var(--dim)}
 
+/* ── Details/More ── */
+details.more{margin-top:1rem}
+details.more summary{cursor:pointer;color:var(--dim);font-size:.875rem;list-style:none;display:inline-flex;align-items:center;gap:.375rem}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:'↓';font-size:.75rem;transition:transform var(--fast)}
+details[open].more summary::after{transform:rotate(180deg)}
+.more-body{padding-top:1rem;color:var(--muted);font-size:.9375rem;display:flex;flex-direction:column;gap:.75rem}
+
 /* ── Responsive ── */
 @media(max-width:47.9rem){
   .pain-list,.gains-grid,.obj-list,.blog-grid{grid-template-columns:1fr}
@@ -197,22 +205,23 @@ button{cursor:pointer;border:0;background:transparent;font:inherit}
 </head>
 <body>
 
-<!-- ── HEADER ── -->
-<header class="site-header" role="banner">
+<!-- ── Header ── -->
+<header class="site-header">
   <div class="wrap">
-    <a href="index.html" class="logo" aria-label="MIB · Manager in Business — Accueil">
+    <a class="logo" href="./">
       <span class="logo-mark">MIB</span>
       <span class="logo-sub">Manager in Business</span>
+      <span class="sr-only"> | Accueil</span>
     </a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="menu-panel" aria-label="Ouvrir le menu">
+    <button class="menu-btn" aria-controls="menu-panel" aria-expanded="false" aria-label="Ouvrir le menu">
       <span></span><span></span><span></span>
     </button>
   </div>
 </header>
 
-<!-- ── MENU PANEL ── -->
-<div id="menu-panel" class="menu-panel" role="dialog" aria-modal="true" aria-label="Menu principal" aria-hidden="true">
-  <nav class="menu-nav">
+<!-- ── Menu panel ── -->
+<nav id="menu-panel" class="menu-panel" aria-hidden="true" aria-label="Menu principal">
+  <div class="menu-nav">
     <div class="menu-groups">
       <div>
         <p class="menu-group-title">Vos situations</p>
@@ -220,7 +229,7 @@ button{cursor:pointer;border:0;background:transparent;font:inherit}
           <li><a href="gagner-du-temps-avec-ia.html">Gagner du temps avec l'IA</a></li>
           <li><a href="fluidifier-quotidien-equipes.html">Fluidifier le quotidien des équipes</a></li>
           <li><a href="structurer-entreprise-serenement.html">Structurer son entreprise sereinement</a></li>
-          <li><a href="attirer-plus-de-clients-qualifies.html" aria-current="page">Attirer plus de clients qualifiés</a></li>
+          <li><a href="attirer-plus-de-clients-qualifies.html" class="active">Attirer plus de clients qualifiés</a></li>
         </ul>
       </div>
       <div>
@@ -233,262 +242,273 @@ button{cursor:pointer;border:0;background:transparent;font:inherit}
         </ul>
       </div>
     </div>
-    <div class="menu-contact">
-      <a href="https://cal.com/mibcontact/15min" class="btn" target="_blank" rel="noopener">
-        <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-        Réserver un point de 15 min
-      </a>
+    <div class="menu-secondary">
+      <a href="#qui-sommes-nous">Qui sommes-nous</a>
+      <a href="https://cal.com/mibcontact/15min" rel="noopener" target="_blank">Réserver mon diagnostic gratuit</a>
+      <a href="mailto:contact@managerinbusiness.com">contact@managerinbusiness.com</a>
     </div>
-  </nav>
-</div>
-
-<!-- ── BREADCRUMB ── -->
-<nav class="breadcrumb-nav" aria-label="Fil d'Ariane">
-  <div class="wrap">
-    <ol class="breadcrumb">
-      <li><a href="index.html">Accueil</a></li>
-      <li><a href="web-design-communication.html">Site Web, Image &amp; Acquisition clients</a></li>
-      <li aria-current="page">Attirer plus de clients qualifiés</li>
-    </ol>
   </div>
 </nav>
 
-<!-- ── HERO ── -->
-<section class="section hero-section" aria-labelledby="hero-title">
-  <div class="wrap wrap-text">
-    <div class="label">Votre situation</div>
-    <h1 id="hero-title" class="section-title section-title--xl">
-      Mon site ne m'apporte pas assez de <span class="gold">clients qualifiés</span> et je perds des opportunités.
-    </h1>
-    <p class="hero-desc">
-      Vous avez un site. Des visiteurs. Peut-être même du trafic. Mais les demandes de devis n'arrivent pas, ou ce sont les mauvais profils qui vous contactent — des budgets trop faibles, des projets hors de votre cœur de métier. Vous sentez que quelque chose ne passe pas, mais vous ne savez pas exactement où ça accroche.
-    </p>
-    <a href="https://cal.com/mibcontact/15min" class="btn" target="_blank" rel="noopener">
-      <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-      Réserver un point de 15 min
-    </a>
-    <p class="btn-note">Gratuit · Sans engagement · Réponse sous 24 h</p>
-  </div>
-</section>
+<main id="main">
 
-<!-- ── POINTS DE DOULEUR ── -->
-<section class="section pain-section" aria-labelledby="pain-title">
-  <div class="wrap">
-    <div class="section-head wrap-text">
-      <div class="label">Ce que vous vivez</div>
-      <h2 id="pain-title" class="section-title">Ce qui bloque la conversion en ligne</h2>
+  <!-- ── Breadcrumb ── -->
+  <nav class="breadcrumb wrap" aria-label="Fil d'Ariane">
+    <ol>
+      <li><a href="./">Accueil</a></li>
+      <li><span aria-current="page">Attirer plus de clients qualifiés</span></li>
+    </ol>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero wrap beam" aria-labelledby="hero-title">
+    <p class="label hero-label">Votre situation</p>
+    <h1 id="hero-title" class="hero-title">
+      Je veux que mon site m'apporte plus de <em class="gold">clients qualifiés</em> et soutienne ma rentabilité.
+    </h1>
+    <p class="hero-lead">
+      Vous avez un site internet et des visiteurs, mais les demandes de devis restent rares ou proviennent de contacts qui ne correspondent pas à votre cœur de métier. Vous sentez que votre valeur n'est pas perçue à sa juste mesure. MIB clarifie votre positionnement et optimise votre parcours client pour transformer vos visiteurs en opportunités qualifiées, tout en vous faisant gagner un temps précieux au quotidien.
+    </p>
+    <div class="hero-actions">
+      <a class="btn" href="https://cal.com/mibcontact/15min" rel="noopener" target="_blank">
+        Réserver mon diagnostic gratuit
+        <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="sr-only"> (nouvel onglet)</span>
+      </a>
+      <p class="hero-note">15 min · Gratuit · Sans engagement</p>
     </div>
-    <ul class="pain-grid" role="list">
-      <li class="pain-card">
+  </section>
+
+  <!-- ── Points de douleur ── -->
+  <section class="section pain wrap" aria-labelledby="titre-pain">
+    <div class="section-head">
+      <p class="label">Ce que vous vivez</p>
+      <h2 id="titre-pain" class="section-title wrap-text">
+        Ce qui freine vos demandes de devis en ligne
+      </h2>
+    </div>
+    <ul class="pain-list">
+      <li class="pain-item">
         <div class="pain-icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 2"/></svg>
         </div>
-        <h3 class="pain-title">Votre offre n'est pas lisible en 10 secondes</h3>
-        <p class="pain-desc">Un visiteur qui ne comprend pas ce que vous faites et pour qui vous le faites quitte la page. Sans effort, sans vous contacter.</p>
+        <div class="pain-text">
+          <strong>Votre offre n'est pas comprise immédiatement.</strong>
+          <p>Un visiteur qui ne saisit pas dès les premiers instants ce que vous faites et pour qui vous le faites quitte votre site sans vous contacter.</p>
+        </div>
       </li>
-      <li class="pain-card">
+      <li class="pain-item">
         <div class="pain-icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.59 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.81A16 16 0 0 0 16 16.09l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4h12M2 8h8M2 12h5"/></svg>
         </div>
-        <h3 class="pain-title">Les demandes de contact ne se transforment pas</h3>
-        <p class="pain-desc">Des formulaires peu convaincants, un manque de réassurance, des prochaines étapes floues — le visiteur hésite et repart chercher ailleurs.</p>
+        <div class="pain-text">
+          <strong>Vos demandes de contact ne se concrétisent pas.</strong>
+          <p>Des formulaires peu engageants, un manque de réassurance ou des prochaines étapes floues font hésiter le prospect, qui repart chercher ailleurs.</p>
+        </div>
       </li>
-      <li class="pain-card">
+      <li class="pain-item">
         <div class="pain-icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2v4l3 3"/><circle cx="8" cy="8" r="6"/></svg>
         </div>
-        <h3 class="pain-title">Votre crédibilité n'est pas visible</h3>
-        <p class="pain-desc">Vous avez des résultats, des clients satisfaits, de l'expérience. Mais rien de tout ça ne ressort sur votre site. Le visiteur n'a aucune raison de vous faire confiance plutôt qu'un autre.</p>
+        <div class="pain-text">
+          <strong>Votre crédibilité reste invisible.</strong>
+          <p>Vous avez des résultats concrets, des clients satisfaits et un vrai savoir-faire, mais rien de tout cela ne ressort clairement. Le visiteur n'a aucune raison de vous choisir plutôt qu'un confrère.</p>
+        </div>
       </li>
-      <li class="pain-card">
+      <li class="pain-item">
         <div class="pain-icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="6" r="3"/><path d="M3 14c0-2.8 2.2-5 5-5s5 2.2 5 5"/></svg>
         </div>
-        <h3 class="pain-title">Le site ne travaille pas pour vous</h3>
-        <p class="pain-desc">Votre site est présent, mais passif. Il attend qu'on le trouve et qu'on prenne l'initiative. Il ne guide pas, ne relance pas, ne capte pas les visiteurs intéressés.</p>
+        <div class="pain-text">
+          <strong>Votre site reste passif.</strong>
+          <p>Il attend que l'on vous trouve sans guider le visiteur, ni rassurer ses doutes, ni faciliter la prise de rendez-vous avec vous.</p>
+        </div>
       </li>
     </ul>
-  </div>
-</section>
+  </section>
 
-<!-- ── TRIPLE GAIN ── -->
-<section class="section gain-section" aria-labelledby="gain-title">
-  <div class="wrap">
-    <div class="section-head wrap-text">
-      <div class="label">Ce que ça change</div>
-      <h2 id="gain-title" class="section-title">Ce que vous gagnez en clarifiant votre présence</h2>
-    </div>
-    <div class="gain-grid">
-      <div class="gain-item">
-        <div class="gain-num" aria-hidden="true">01</div>
-        <h3 class="gain-title">Moins de contacts, de meilleure qualité</h3>
-        <p class="gain-desc">Un message plus ciblé attire les bons profils et en éloigne d'autres. Vous passez moins de temps à qualifier, plus de temps à travailler avec des clients qui vous correspondent.</p>
-      </div>
-      <div class="gain-item">
-        <div class="gain-num" aria-hidden="true">02</div>
-        <h3 class="gain-title">Votre crédibilité fait le travail à votre place</h3>
-        <p class="gain-desc">Quand vos résultats passés, vos approches et vos témoignages sont visibles, les visiteurs arrivent au rendez-vous déjà convaincus. Le commercial devient plus simple.</p>
-      </div>
-      <div class="gain-item">
-        <div class="gain-num" aria-hidden="true">03</div>
-        <h3 class="gain-title">Votre site génère des demandes régulières</h3>
-        <p class="gain-desc">Un site bien orienté produit des demandes de façon continue — pas uniquement quand vous relancez votre réseau ou publiez sur les réseaux sociaux.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── MÉTHODE ── -->
-<section class="section method-section" aria-labelledby="method-title">
-  <div class="wrap">
-    <div class="section-head wrap-text">
-      <div class="label">Notre approche</div>
-      <h2 id="method-title" class="section-title">Comment on travaille ensemble</h2>
-    </div>
-    <ol class="method-steps" role="list">
-      <li class="method-step">
-        <div class="step-num" aria-hidden="true">1</div>
-        <div class="step-content">
-          <h3 class="step-title">On analyse ce qui bloque</h3>
-          <p class="step-desc">On regarde votre site tel qu'un visiteur le voit : message principal, clarté de l'offre, éléments de crédibilité, parcours vers le contact. On identifie les deux ou trois points qui coûtent le plus de conversions.</p>
-        </div>
-      </li>
-      <li class="method-step">
-        <div class="step-num" aria-hidden="true">2</div>
-        <div class="step-content">
-          <h3 class="step-title">On clarifie votre message et votre positionnement</h3>
-          <p class="step-desc">Pour qui travaillez-vous vraiment ? Quel problème vous résolvez mieux que les autres ? Ces réponses deviennent le fil conducteur de votre communication en ligne, pas un résumé de votre catalogue de services.</p>
-        </div>
-      </li>
-      <li class="method-step">
-        <div class="step-num" aria-hidden="true">3</div>
-        <div class="step-content">
-          <h3 class="step-title">On restructure les pages clés</h3>
-          <p class="step-desc">Page d'accueil, page de services, page de contact : on repense le contenu et l'enchaînement pour guider un visiteur depuis sa première impression jusqu'à une demande de devis.</p>
-        </div>
-      </li>
-      <li class="method-step">
-        <div class="step-num" aria-hidden="true">4</div>
-        <div class="step-content">
-          <h3 class="step-title">On installe ce qui capte et relance</h3>
-          <p class="step-desc">Formulaire adapté, mécanisme de prise de rendez-vous, contenu qui revient régulièrement devant votre cible. Votre site se met à travailler entre deux publications.</p>
-        </div>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ── OBJECTIONS ── -->
-<section class="section objection-section" aria-labelledby="obj-title">
-  <div class="wrap">
-    <div class="section-head wrap-text">
-      <div class="label">Vos questions</div>
-      <h2 id="obj-title" class="section-title">Ce qu'on entend souvent</h2>
-    </div>
-    <div class="objection-grid">
-      <div class="objection-item">
-        <h3 class="objection-q">"On a déjà refait le site il y a deux ans, je ne veux pas tout recommencer."</h3>
-        <p class="objection-a">Refaire le site n'est pas toujours la réponse. Dans la plupart des cas, ce sont le message, le contenu et le parcours de contact qui posent problème — pas le design. On commence par là.</p>
-      </div>
-      <div class="objection-item">
-        <h3 class="objection-q">"Notre activité vient surtout du bouche-à-oreille, pas du web."</h3>
-        <p class="objection-a">Le bouche-à-oreille amène des prospects sur votre site pour vérifier votre crédibilité. Si ce qu'ils voient ne les convainc pas, vous perdez des contacts qui vous avaient déjà été recommandés.</p>
-      </div>
-      <div class="objection-item">
-        <h3 class="objection-q">"On n'a pas les ressources pour faire du contenu régulier."</h3>
-        <p class="objection-a">On ne mise pas sur un volume de contenu. On mise sur des pages qui répondent exactement aux questions que se posent vos clients avant de vous contacter. Quelques pages bien faites valent mieux que cinquante articles tièdes.</p>
-      </div>
-      <div class="objection-item">
-        <h3 class="objection-q">"On a essayé la pub en ligne, ça n'a rien donné."</h3>
-        <p class="objection-a">La publicité amplifie ce qui existe déjà. Si la page d'atterrissage est floue ou peu convaincante, la pub ne change rien — elle envoie juste plus de visiteurs sur une page qui ne convertit pas. On commence par la page.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── TEASER L2 ── -->
-<section class="section teaser-section" aria-labelledby="teaser-title">
-  <div class="wrap wrap-text">
-    <div class="label">Pour aller plus loin</div>
-    <h2 id="teaser-title" class="section-title">Site Web, Image &amp; Acquisition clients</h2>
-    <p class="teaser-desc">
-      L'acquisition par le web est un sujet de fond : identité visuelle cohérente, référencement naturel, stratégie de contenu, parcours de conversion. Nos collaborateurs dédiés sur ce pilier accompagnent les dirigeants qui veulent que leur présence en ligne travaille pour eux, pas seulement les représente.
-    </p>
-    <a href="web-design-communication.html" class="btn">
-      <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      Découvrir notre expertise
-    </a>
-  </div>
-</section>
-
-<!-- ── BLOG MAILLAGE ── -->
-<section class="section blog-section" aria-labelledby="blog-title">
-  <div class="wrap">
+  <!-- ── Triple gain ── -->
+  <section class="section gains wrap" aria-labelledby="titre-gains">
     <div class="section-head">
-      <div class="label">Ressources</div>
-      <h2 id="blog-title" class="section-title">Sur le même sujet</h2>
+      <p class="label">Ce que vous gagnez</p>
+      <h2 id="titre-gains" class="section-title">
+        Ce que vous gagnez en clarifiant votre présence en ligne
+      </h2>
+    </div>
+    <div class="gains-grid">
+      <div class="gain-card">
+        <div class="gain-number" aria-hidden="true">01</div>
+        <p class="gain-label">Des contacts mieux ciblés et plus qualifiés</p>
+        <p class="gain-desc">Un message clair attire les bons profils et filtre naturellement les demandes hors cible. Vous gagnez un temps précieux en prospection et consacrez votre énergie aux clients réellement rentables pour votre activité.</p>
+      </div>
+      <div class="gain-card">
+        <div class="gain-number" aria-hidden="true">02</div>
+        <p class="gain-label">Votre crédibilité convainc avant même le rendez-vous</p>
+        <p class="gain-desc">Lorsque vos réalisations, votre approche et vos preuves de confiance sont visibles, vos prospects arrivent au premier échange déjà rassurés. Vos entretiens commerciaux deviennent plus fluides et sereins.</p>
+      </div>
+      <div class="gain-card">
+        <div class="gain-number" aria-hidden="true">03</div>
+        <p class="gain-label">Votre site génère des opportunités régulières</p>
+        <p class="gain-desc">Un parcours bien pensé produit des demandes de devis de manière continue, sans dépendre uniquement de votre réseau ou de vos publications sur les réseaux sociaux.</p>
+      </div>
+    </div>
+    <p class="signature" style="margin-top:3rem">Gagnez en temps, en sérénité <span>et en rentabilité chaque mois.</span></p>
+  </section>
+
+  <!-- ── Méthode ── -->
+  <section class="section how wrap beam" aria-labelledby="titre-how">
+    <div class="section-head">
+      <p class="label">Notre méthode</p>
+      <h2 id="titre-how" class="section-title wrap-text">
+        Comment nous travaillons ensemble
+      </h2>
+    </div>
+    <div class="steps wrap-text">
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <strong>Nous analysons ce qui freine vos contacts</strong>
+          <p>Un <strong style="display:inline;font-size:inherit;margin:0">collaborateur dédié</strong> examine votre site avec le regard de vos futurs clients : clarté de l'offre, preuves de confiance, simplicité du parcours de contact. Nous identifions les leviers prioritaires qui bloquent vos demandes de devis.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <strong>Nous clarifions votre message et votre positionnement</strong>
+          <p>Pour qui travaillez-vous vraiment ? Quel problème résolvez-vous mieux que vos confrères ? Vos réponses deviennent le fil conducteur de votre site, loin d'un simple catalogue technique.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <strong>Nous restructurons vos pages clés</strong>
+          <p>Page d'accueil, présentation de vos offres, page de contact : nous réorganisons vos contenus pour guider sereinement chaque visiteur depuis sa première impression jusqu'à sa demande de devis.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <strong>Nous installons des outils simples et assurons un suivi régulier</strong>
+          <p>Formulaire qualifiant, prise de rendez-vous en ligne fluide et contenus ciblés : votre site travaille pour vous au quotidien, accompagné de <strong style="display:inline;font-size:inherit;margin:0">points réguliers</strong> pour mesurer vos retours et ajuster vos pages.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Objections courantes ── -->
+  <section class="section objections wrap" aria-labelledby="titre-obj">
+    <div class="section-head">
+      <p class="label">Vos questions avant de démarrer</p>
+      <h2 id="titre-obj" class="section-title wrap-text">
+        Les questions que vous vous posez avant de démarrer
+      </h2>
+    </div>
+    <ul class="obj-list">
+      <li class="obj-item">
+        <p class="obj-q">«&nbsp;Nous avons déjà refait notre site récemment, je ne veux pas tout recommencer.&nbsp;»</p>
+        <p class="obj-a">Refaire entièrement un site est rarement nécessaire. Dans la grande majorité des cas, ce sont le message, la structure des textes et le parcours de contact qu'il faut ajuster, pas le graphisme. Nous intervenons directement sur l'essentiel.</p>
+      </li>
+      <li class="obj-item">
+        <p class="obj-q">«&nbsp;Notre activité vient surtout du bouche-à-oreille, pas d'internet.&nbsp;»</p>
+        <p class="obj-a">Le bouche-à-oreille amène systématiquement vos prospects sur votre site pour vérifier votre sérieux. Si votre page ne reflète pas la qualité de votre travail, vous laissez échapper des clients qui vous étaient déjà recommandés.</p>
+      </li>
+      <li class="obj-item">
+        <p class="obj-q">«&nbsp;Nous n'avons pas le temps de publier du contenu en permanence.&nbsp;»</p>
+        <p class="obj-a">Nous ne misons pas sur la quantité, mais sur la précision. Quelques pages claires qui répondent exactement aux questions de vos futurs clients sont bien plus efficaces et rentables qu'une multitude d'articles publiés à la hâte.</p>
+      </li>
+      <li class="obj-item">
+        <p class="obj-q">«&nbsp;Nous avons déjà testé la publicité en ligne sans résultat probant.&nbsp;»</p>
+        <p class="obj-a">La publicité ne fait qu'amplifier l'efficacité de votre site. Si le message de votre page est flou, la publicité génère des clics sans demandes de devis. Nous optimisons d'abord votre page pour rentabiliser chaque visiteur.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ── Teaser expertise ── -->
+  <section class="section level2-teaser wrap" aria-labelledby="titre-level2">
+    <div class="section-head">
+      <p class="label">Aller plus loin</p>
+      <h2 id="titre-level2" class="section-title wrap-text">
+        Site Web, Image &amp; Acquisition clients
+      </h2>
+    </div>
+    <a href="web-design-communication.html" class="teaser-card" aria-label="Découvrir notre expertise Site Web, Image et Acquisition clients">
+      <div class="teaser-icon" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2l1.5 4.5H14l-3.75 2.75L11.5 14 8 11.25 4.5 14l1.25-4.75L2 6.5h4.5z"/></svg>
+      </div>
+      <div class="teaser-body">
+        <p class="label">Notre expertise</p>
+        <p>Attirer des clients qualifiés repose sur un ensemble cohérent : une image professionnelle soignée, une visibilité durable sur Google et un parcours pensé pour convertir vos visiteurs en clients. Nos <strong>collaborateurs dédiés</strong> accompagnent les dirigeants qui veulent un site réellement rentable au service de leur développement.</p>
+        <span class="teaser-link">
+          Découvrir notre expertise
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5"/></svg>
+        </span>
+      </div>
+    </a>
+  </section>
+
+  <!-- ── Maillage blog ── -->
+  <section class="section blog-maillage wrap" aria-labelledby="titre-blog">
+    <div class="section-head">
+      <p class="label">Ressources</p>
+      <h2 id="titre-blog" class="section-title wrap-text">
+        Sur le même sujet
+      </h2>
     </div>
     <div class="blog-grid">
-      <article class="blog-card">
-        <div class="blog-tag">Site web</div>
-        <h3 class="blog-card-title">Ce que vos visiteurs regardent en 10 secondes — et ce qu'ils ne voient pas</h3>
-        <p class="blog-card-desc">Les éléments qui font qu'un visiteur reste ou repart, avant même d'avoir lu votre offre. Ce qu'on vérifie en premier sur un site qui ne génère pas de contacts.</p>
-        <a href="#" class="blog-card-link" aria-label="Lire l'article sur les 10 premières secondes">
-          À venir
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </article>
-      <article class="blog-card">
-        <div class="blog-tag">Positionnement</div>
-        <h3 class="blog-card-title">Clarifier son offre sans tout reformuler : trois questions à se poser</h3>
-        <p class="blog-card-desc">Un message flou n'est pas un problème de rédaction. C'est un problème de positionnement. Voici par où commencer pour le clarifier sans tout remettre à plat.</p>
-        <a href="#" class="blog-card-link" aria-label="Lire l'article sur la clarification d'offre">
-          À venir
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </article>
-      <article class="blog-card">
-        <div class="blog-tag">Conversion</div>
-        <h3 class="blog-card-title">Transformer les visiteurs en demandes de devis : ce qui change vraiment</h3>
-        <p class="blog-card-desc">Retour sur un accompagnement : un site avec du trafic mais peu de contacts. Ce qu'on a changé, et ce que ça a produit en 8 semaines.</p>
-        <a href="#" class="blog-card-link" aria-label="Lire le retour d'expérience conversion">
-          À venir
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </article>
+      <div class="blog-card">
+        <p class="label">À venir</p>
+        <strong>Ce que vos visiteurs regardent dès les premiers instants sur votre site</strong>
+        <p>Les éléments décisifs qui incitent un prospect à rester ou à repartir avant même d'avoir lu votre offre. Ce que nous vérifions en priorité.</p>
+        <span class="blog-card-link" aria-hidden="true">Prochainement ↗</span>
+      </div>
+      <div class="blog-card">
+        <p class="label">À venir</p>
+        <strong>Clarifier son offre sans tout reformuler : les repères essentiels</strong>
+        <p>Un manque de contacts est rarement un problème de rédaction, mais de positionnement. Voici par où commencer pour clarifier votre message simplement.</p>
+        <span class="blog-card-link" aria-hidden="true">Prochainement ↗</span>
+      </div>
+      <div class="blog-card">
+        <p class="label">À venir</p>
+        <strong>Transformer vos visiteurs en demandes de devis : ce qui change vraiment</strong>
+        <p>Retour sur un accompagnement concret : un site avec du trafic mais peu de contacts qualifiés. Les ajustements mis en place et les résultats obtenus.</p>
+        <span class="blog-card-link" aria-hidden="true">Prochainement ↗</span>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ── CTA FINAL ── -->
-<section class="section cta-section" aria-labelledby="cta-title">
-  <div class="wrap wrap-text">
-    <div class="label">Passez à l'action</div>
-    <h2 id="cta-title" class="section-title">Un regard neuf sur votre site, ça commence par 15 min</h2>
-    <p class="cta-desc">On regarde ensemble ce qui bloque vos conversions aujourd'hui et les deux ou trois choses à corriger en priorité. Sans engagement, sans présentation commerciale.</p>
-    <a href="https://cal.com/mibcontact/15min" class="btn" target="_blank" rel="noopener">
-      <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-      Réserver mon créneau
-    </a>
-    <p class="btn-note">Gratuit · Sans engagement · Réponse sous 24 h</p>
-    <p class="signature">Gagnez en <span>temps, en sérénité</span> et en <span>rentabilité</span> chaque mois.</p>
-  </div>
-</section>
-
-<!-- ── FOOTER ── -->
-<footer class="site-footer" role="contentinfo">
-  <div class="wrap">
-    <div class="footer-top">
-      <a href="index.html" class="logo footer-logo" aria-label="MIB · Manager in Business — Accueil">
-        <span class="logo-mark">MIB</span>
-        <span class="logo-sub">Manager in Business</span>
+  <!-- ── CTA final ── -->
+  <footer class="site-footer">
+    <section class="wrap footer-cta beam" aria-labelledby="titre-contact">
+      <h2 id="titre-contact" class="cta-title">Un regard neuf sur votre site commence par un diagnostic de 15 minutes</h2>
+      <p class="cta-text">
+        Échangez avec un <strong>collaborateur dédié</strong> pour identifier ce qui freine vos demandes de devis aujourd'hui et découvrir les actions prioritaires pour attirer des clients qualifiés. Sans engagement.
+      </p>
+      <div class="cta-actions">
+        <a class="btn" href="https://cal.com/mibcontact/15min" rel="noopener" target="_blank">
+        Réserver mon diagnostic gratuit
+        <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="sr-only"> (nouvel onglet)</span>
       </a>
+        <p class="btn-note">15 min · Gratuit · Sans engagement</p>
+      </div>
+      <p class="cta-mail-line">Ou par e-mail : <a class="cta-mail" href="mailto:contact@managerinbusiness.com">contact@managerinbusiness.com</a> <span class="note">· Sans engagement</span></p>
+    </section>
+
+    <div class="wrap footer-bottom">
+      <div class="footer-brand">
+        <a class="logo" href="./">
+          <span class="logo-mark">MIB</span>
+          <span class="logo-sub">Manager in Business</span>
+          <span class="sr-only"> | Accueil</span>
+        </a>
+        <p class="signature">Gagnez en temps, en sérénité <span>et en rentabilité chaque mois.</span></p>
+      </div>
       <nav class="footer-nav" aria-label="Plan du site">
         <ul>
           <li><a href="gagner-du-temps-avec-ia.html">Gagner du temps avec l'IA</a></li>
           <li><a href="fluidifier-quotidien-equipes.html">Fluidifier le quotidien des équipes</a></li>
           <li><a href="structurer-entreprise-serenement.html">Structurer son entreprise sereinement</a></li>
-          <li><a href="attirer-plus-de-clients-qualifies.html" aria-current="page">Attirer plus de clients qualifiés</a></li>
+          <li><a href="attirer-plus-de-clients-qualifies.html">Attirer plus de clients qualifiés</a></li>
           <li><a href="ingenierie-data-ia.html">Automatisation, Outils &amp; IA</a></li>
           <li><a href="performance-humaine.html">Performance &amp; Énergie humaine</a></li>
           <li><a href="rse-qualite-de-vie-au-travail.html">Organisation &amp; Qualité de vie au travail</a></li>
@@ -496,8 +516,6 @@ button{cursor:pointer;border:0;background:transparent;font:inherit}
           <li><a href="#">Blog</a></li>
         </ul>
       </nav>
-    </div>
-    <div class="footer-bottom">
       <ul class="footer-legal">
         <li><a href="#">Mentions légales</a></li>
         <li><a href="#">Confidentialité</a></li>
@@ -508,8 +526,9 @@ button{cursor:pointer;border:0;background:transparent;font:inherit}
         <li>© 2026 MIB · Manager in Business</li>
       </ul>
     </div>
-  </div>
-</footer>
+  </footer>
+
+</main>
 
 <script>
 (function(){

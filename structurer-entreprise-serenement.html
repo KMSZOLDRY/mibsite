@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Structurer son entreprise pour grandir sereinement | Manager In Business</title>
-<meta name="description" content="Votre entreprise grandit mais l'organisation ne suit pas ? MIB pose les bases qui vous permettent de déléguer vraiment, de tenir la charge et de respirer — sans tout remettre à plat ni perdre vos équipes en route.">
+<meta name="description" content="Votre entreprise grandit ? MIB pose un cadre clair pour libérer votre agenda, apaiser vos équipes et renforcer votre rentabilité.">
 <meta property="og:title" content="Structurer son entreprise pour grandir sereinement | Manager In Business">
-<meta property="og:description" content="Votre entreprise grandit mais l'organisation ne suit pas ? MIB pose les bases qui vous permettent de déléguer vraiment, de tenir la charge et de respirer.">
+<meta property="og:description" content="Votre entreprise grandit ? MIB pose un cadre clair pour libérer votre agenda, apaiser vos équipes et renforcer votre rentabilité.">
 <meta property="og:type" content="article">
 <link rel="canonical" href="https://managerinbusiness.com/structurer-entreprise-serenement/">
 <style>
@@ -188,6 +188,14 @@ button{cursor:pointer;border:0;background:transparent;font:inherit}
 .footer-legal a{color:var(--faint);transition:color var(--fast)}
 .footer-legal a:hover{color:var(--dim)}
 
+/* ── Details/More ── */
+details.more{margin-top:1rem}
+details.more summary{cursor:pointer;color:var(--dim);font-size:.875rem;list-style:none;display:inline-flex;align-items:center;gap:.375rem}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:'↓';font-size:.75rem;transition:transform var(--fast)}
+details[open].more summary::after{transform:rotate(180deg)}
+.more-body{padding-top:1rem;color:var(--muted);font-size:.9375rem;display:flex;flex-direction:column;gap:.75rem}
+
 /* ── Responsive ── */
 @media(max-width:47.9rem){
   .pain-list,.gains-grid,.obj-list,.blog-grid{grid-template-columns:1fr}
@@ -197,29 +205,30 @@ button{cursor:pointer;border:0;background:transparent;font:inherit}
 </head>
 <body>
 
-<!-- ── HEADER ── -->
-<header class="site-header" role="banner">
+<!-- ── Header ── -->
+<header class="site-header">
   <div class="wrap">
-    <a href="index.html" class="logo" aria-label="MIB · Manager in Business — Accueil">
+    <a class="logo" href="./">
       <span class="logo-mark">MIB</span>
       <span class="logo-sub">Manager in Business</span>
+      <span class="sr-only"> | Accueil</span>
     </a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="menu-panel" aria-label="Ouvrir le menu">
+    <button class="menu-btn" aria-controls="menu-panel" aria-expanded="false" aria-label="Ouvrir le menu">
       <span></span><span></span><span></span>
     </button>
   </div>
 </header>
 
-<!-- ── MENU PANEL ── -->
-<div id="menu-panel" class="menu-panel" role="dialog" aria-modal="true" aria-label="Menu principal" aria-hidden="true">
-  <nav class="menu-nav">
+<!-- ── Menu panel ── -->
+<nav id="menu-panel" class="menu-panel" aria-hidden="true" aria-label="Menu principal">
+  <div class="menu-nav">
     <div class="menu-groups">
       <div>
         <p class="menu-group-title">Vos situations</p>
         <ul class="menu-list">
           <li><a href="gagner-du-temps-avec-ia.html">Gagner du temps avec l'IA</a></li>
           <li><a href="fluidifier-quotidien-equipes.html">Fluidifier le quotidien des équipes</a></li>
-          <li><a href="structurer-entreprise-serenement.html" aria-current="page">Structurer son entreprise sereinement</a></li>
+          <li><a href="structurer-entreprise-serenement.html" class="active">Structurer son entreprise sereinement</a></li>
           <li><a href="attirer-plus-de-clients-qualifies.html">Attirer plus de clients qualifiés</a></li>
         </ul>
       </div>
@@ -233,261 +242,273 @@ button{cursor:pointer;border:0;background:transparent;font:inherit}
         </ul>
       </div>
     </div>
-    <div class="menu-contact">
-      <a href="https://cal.com/mibcontact/15min" class="btn" target="_blank" rel="noopener">
-        <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-        Réserver un point de 15 min
-      </a>
+    <div class="menu-secondary">
+      <a href="#qui-sommes-nous">Qui sommes-nous</a>
+      <a href="https://cal.com/mibcontact/15min" rel="noopener" target="_blank">Réserver mon diagnostic gratuit</a>
+      <a href="mailto:contact@managerinbusiness.com">contact@managerinbusiness.com</a>
     </div>
-  </nav>
-</div>
-
-<!-- ── BREADCRUMB ── -->
-<nav class="breadcrumb-nav" aria-label="Fil d'Ariane">
-  <div class="wrap">
-    <ol class="breadcrumb">
-      <li><a href="index.html">Accueil</a></li>
-      <li><a href="rse-qualite-de-vie-au-travail.html">Organisation &amp; Qualité de vie au travail</a></li>
-      <li aria-current="page">Structurer son entreprise sereinement</li>
-    </ol>
   </div>
 </nav>
 
-<!-- ── HERO ── -->
-<section class="section hero-section" aria-labelledby="hero-title">
-  <div class="wrap wrap-text">
-    <div class="label">Votre situation</div>
-    <h1 id="hero-title" class="section-title section-title--xl">
-      Je veux <span class="gold">structurer mon entreprise</span> pour grandir sereinement, sans m'épuiser.
-    </h1>
-    <p class="hero-desc">
-      Les premières années, le dirigeant porte tout. Ça tient. Puis l'équipe grossit, les missions se multiplient, et on réalise que l'organisation d'avant ne suffit plus. Les décisions reviennent toutes sur le même bureau. Les priorités changent trois fois par semaine. Et la croissance que vous avez cherchée commence à vous peser.
-    </p>
-    <a href="https://cal.com/mibcontact/15min" class="btn" target="_blank" rel="noopener">
-      <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-      Réserver un point de 15 min
-    </a>
-    <p class="btn-note">Gratuit · Sans engagement · Réponse sous 24 h</p>
-  </div>
-</section>
+<main id="main">
 
-<!-- ── POINTS DE DOULEUR ── -->
-<section class="section pain-section" aria-labelledby="pain-title">
-  <div class="wrap">
-    <div class="section-head wrap-text">
-      <div class="label">Ce que vous vivez</div>
-      <h2 id="pain-title" class="section-title">Quand l'organisation ne tient plus la charge</h2>
+  <!-- ── Breadcrumb ── -->
+  <nav class="breadcrumb wrap" aria-label="Fil d'Ariane">
+    <ol>
+      <li><a href="./">Accueil</a></li>
+      <li><a href="rse-qualite-de-vie-au-travail.html">Organisation &amp; Qualité de vie au travail</a></li>
+      <li><span aria-current="page">Structurer son entreprise sereinement</span></li>
+    </ol>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero wrap beam" aria-labelledby="hero-title">
+    <p class="label hero-label">Votre situation</p>
+    <h1 id="hero-title" class="hero-title">
+      Je veux <em class="gold">structurer mon entreprise</em> pour grandir sereinement et gagner en rentabilité.
+    </h1>
+    <p class="hero-lead">
+      Les premières années, vous portez tout sur vos épaules et votre entreprise avance grâce à votre énergie. Puis votre équipe grandit, les projets se multiplient et votre organisation d'origine ne suffit plus. Toutes les décisions reviennent sur votre bureau, les priorités bougent sans cesse et votre croissance pèse sur votre quotidien. MIB vous aide à poser un cadre clair pour libérer votre agenda, apaiser vos équipes et soutenir votre rentabilité.
+    </p>
+    <div class="hero-actions">
+      <a class="btn" href="https://cal.com/mibcontact/15min" rel="noopener" target="_blank">
+        Réserver mon diagnostic gratuit
+        <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="sr-only"> (nouvel onglet)</span>
+      </a>
+      <p class="hero-note">15 min · Gratuit · Sans engagement</p>
     </div>
-    <ul class="pain-grid" role="list">
-      <li class="pain-card">
+  </section>
+
+  <!-- ── Points de douleur ── -->
+  <section class="section pain wrap" aria-labelledby="titre-pain">
+    <div class="section-head">
+      <p class="label">Ce que vous vivez</p>
+      <h2 id="titre-pain" class="section-title wrap-text">
+        Quand votre organisation ne suffit plus à absorber la croissance
+      </h2>
+    </div>
+    <ul class="pain-list">
+      <li class="pain-item">
         <div class="pain-icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 2"/></svg>
         </div>
-        <h3 class="pain-title">Les décisions ne se délèguent pas</h3>
-        <p class="pain-desc">Chaque problème remonte. Votre équipe attend votre validation pour avancer, même sur des sujets qu'elle devrait trancher seule.</p>
+        <div class="pain-text">
+          <strong>Les décisions ne se délèguent pas.</strong>
+          <p>Chaque sujet remonte jusqu'à vous. Votre équipe attend votre validation pour avancer, même sur des opérations courantes qu'elle pourrait gérer seule.</p>
+        </div>
       </li>
-      <li class="pain-card">
+      <li class="pain-item">
         <div class="pain-icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4h12M2 8h8M2 12h5"/></svg>
         </div>
-        <h3 class="pain-title">La charge du dirigeant ne baisse pas</h3>
-        <p class="pain-desc">Vous recrutez, vous déléguer en apparence — mais tout revient dans votre agenda. Les journées s'allongent alors que l'équipe, elle, attend.</p>
+        <div class="pain-text">
+          <strong>Votre charge de travail ne baisse pas.</strong>
+          <p>Vous recrutez et vous déléguez en apparence, mais tous les dossiers reviennent dans votre agenda. Vos journées s'allongent au détriment de votre développement commercial.</p>
+        </div>
       </li>
-      <li class="pain-card">
+      <li class="pain-item">
         <div class="pain-icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2v4l3 3"/><circle cx="8" cy="8" r="6"/></svg>
         </div>
-        <h3 class="pain-title">Les priorités changent trop souvent</h3>
-        <p class="pain-desc">Ce qui était urgent lundi ne l'est plus jeudi. Sans cap stable, chaque semaine ressemble à un feu à éteindre plutôt qu'à une progression.</p>
+        <div class="pain-text">
+          <strong>Les priorités changent trop souvent.</strong>
+          <p>Ce qui semblait urgent en début de semaine passe au second plan deux jours plus tard. Sans cap stable, vous gérez l'urgence au lieu de piloter votre croissance.</p>
+        </div>
       </li>
-      <li class="pain-card">
+      <li class="pain-item">
         <div class="pain-icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="6" r="3"/><path d="M3 14c0-2.8 2.2-5 5-5s5 2.2 5 5"/></svg>
         </div>
-        <h3 class="pain-title">L'équipe avance sans vraie direction</h3>
-        <p class="pain-desc">Chacun fait de son mieux, mais les efforts ne convergent pas. Les rôles se chevauchent, les responsabilités flottent.</p>
+        <div class="pain-text">
+          <strong>Votre équipe avance sans direction claire.</strong>
+          <p>Chacun s'investit avec bonne volonté, mais les efforts manquent de coordination. Les rôles se chevauchent et certaines responsabilités restent floues.</p>
+        </div>
       </li>
     </ul>
-  </div>
-</section>
+  </section>
 
-<!-- ── TRIPLE GAIN ── -->
-<section class="section gain-section" aria-labelledby="gain-title">
-  <div class="wrap">
-    <div class="section-head wrap-text">
-      <div class="label">Ce que ça change</div>
-      <h2 id="gain-title" class="section-title">Ce que vous gagnez en structurant maintenant</h2>
-    </div>
-    <div class="gain-grid">
-      <div class="gain-item">
-        <div class="gain-num" aria-hidden="true">01</div>
-        <h3 class="gain-title">Vous libérez votre agenda</h3>
-        <p class="gain-desc">Quand les rôles sont clairs et les périmètres posés, les décisions courantes ne remontent plus. Votre temps se concentre sur ce que vous seul pouvez faire.</p>
-      </div>
-      <div class="gain-item">
-        <div class="gain-num" aria-hidden="true">02</div>
-        <h3 class="gain-title">Votre équipe gagne en autonomie</h3>
-        <p class="gain-desc">Des périmètres nets et un cap stable donnent à chacun la clarté pour agir sans attendre. Moins de validation, plus de mouvement.</p>
-      </div>
-      <div class="gain-item">
-        <div class="gain-num" aria-hidden="true">03</div>
-        <h3 class="gain-title">La croissance devient tenable</h3>
-        <p class="gain-desc">Une organisation qui tient la charge vous permet d'accueillir de nouveaux clients ou collaborateurs sans que tout s'emballe. Vous grandissez sans vous épuiser.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── MÉTHODE ── -->
-<section class="section method-section" aria-labelledby="method-title">
-  <div class="wrap">
-    <div class="section-head wrap-text">
-      <div class="label">Notre approche</div>
-      <h2 id="method-title" class="section-title">Comment on travaille ensemble</h2>
-    </div>
-    <ol class="method-steps" role="list">
-      <li class="method-step">
-        <div class="step-num" aria-hidden="true">1</div>
-        <div class="step-content">
-          <h3 class="step-title">On cartographie l'existant</h3>
-          <p class="step-desc">Avant de toucher quoi que ce soit, on regarde comment fonctionne votre organisation aujourd'hui : qui décide quoi, où ça bloque, ce qui tient malgré tout. Pas de modèle importé — on part de ce qui existe.</p>
-        </div>
-      </li>
-      <li class="method-step">
-        <div class="step-num" aria-hidden="true">2</div>
-        <div class="step-content">
-          <h3 class="step-title">On clarifie les rôles et les périmètres</h3>
-          <p class="step-desc">On pose par écrit qui fait quoi, qui tranche quoi, et dans quel délai. Simple, lisible, partagé avec l'équipe — pas un organigramme en 14 niveaux.</p>
-        </div>
-      </li>
-      <li class="method-step">
-        <div class="step-num" aria-hidden="true">3</div>
-        <div class="step-content">
-          <h3 class="step-title">On installe les bons rythmes</h3>
-          <p class="step-desc">Points réguliers adaptés à votre taille, cadence de suivi des priorités, temps réservé pour le pilotage. Votre semaine gagne en lisibilité sans se remplir de réunions.</p>
-        </div>
-      </li>
-      <li class="method-step">
-        <div class="step-num" aria-hidden="true">4</div>
-        <div class="step-content">
-          <h3 class="step-title">On ajuste au fil de la croissance</h3>
-          <p class="step-desc">Une structure qui fonctionne à 5 personnes ne tient pas forcément à 15. On reste à vos côtés pour adapter l'organisation à mesure que votre équipe grandit.</p>
-        </div>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ── OBJECTIONS ── -->
-<section class="section objection-section" aria-labelledby="obj-title">
-  <div class="wrap">
-    <div class="section-head wrap-text">
-      <div class="label">Vos questions</div>
-      <h2 id="obj-title" class="section-title">Ce qu'on entend souvent</h2>
-    </div>
-    <div class="objection-grid">
-      <div class="objection-item">
-        <h3 class="objection-q">"On est encore une petite structure, c'est trop tôt pour se structurer."</h3>
-        <p class="objection-a">C'est souvent entre 5 et 15 personnes que les problèmes d'organisation apparaissent. Structurer tôt coûte moins cher que réparer quand ça grippe — et ça évite de perdre des collaborateurs faute de clarté.</p>
-      </div>
-      <div class="objection-item">
-        <h3 class="objection-q">"On a déjà essayé des outils, des tableaux, des process — rien ne tient."</h3>
-        <p class="objection-a">Les outils ne tiennent pas si les rôles ne sont pas clairs en amont. On commence par les fondations — qui décide quoi — avant de parler d'outil ou de méthode.</p>
-      </div>
-      <div class="objection-item">
-        <h3 class="objection-q">"Je ne veux pas que ça devienne bureaucratique."</h3>
-        <p class="objection-a">Structurer ne veut pas dire alourdir. On cherche le minimum qui permet à votre équipe d'avancer sans vous attendre à chaque étape. Rien de plus.</p>
-      </div>
-      <div class="objection-item">
-        <h3 class="objection-q">"Je n'ai pas le temps de me lancer dans un gros chantier."</h3>
-        <p class="objection-a">On ne refait pas tout d'un coup. On identifie les deux ou trois ajustements qui débloquent le plus de charge, et on les installe sans tout arrêter.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── TEASER L2 ── -->
-<section class="section teaser-section" aria-labelledby="teaser-title">
-  <div class="wrap wrap-text">
-    <div class="label">Pour aller plus loin</div>
-    <h2 id="teaser-title" class="section-title">Organisation &amp; Qualité de vie au travail</h2>
-    <p class="teaser-desc">
-      La structuration est un point de départ. Derrière, il y a des sujets de fond : comment préserver la qualité de vie au travail pendant la croissance, comment mettre en place une organisation durable sans épuiser les équipes, comment aligner ambition et conditions de travail. C'est l'expertise que nos collaborateurs dédiés apportent sur ce pilier.
-    </p>
-    <a href="rse-qualite-de-vie-au-travail.html" class="btn">
-      <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      Découvrir notre expertise
-    </a>
-  </div>
-</section>
-
-<!-- ── BLOG MAILLAGE ── -->
-<section class="section blog-section" aria-labelledby="blog-title">
-  <div class="wrap">
+  <!-- ── Triple gain ── -->
+  <section class="section gains wrap" aria-labelledby="titre-gains">
     <div class="section-head">
-      <div class="label">Ressources</div>
-      <h2 id="blog-title" class="section-title">Sur le même sujet</h2>
+      <p class="label">Ce que vous gagnez</p>
+      <h2 id="titre-gains" class="section-title">
+        Ce que vous gagnez en structurant votre entreprise dès maintenant
+      </h2>
+    </div>
+    <div class="gains-grid">
+      <div class="gain-card">
+        <div class="gain-number" aria-hidden="true">01</div>
+        <p class="gain-label">Vous libérez votre agenda</p>
+        <p class="gain-desc">Lorsque les rôles sont clairs et les périmètres définis, les décisions courantes ne remontent plus jusqu'à vous. Vous récupérez des heures précieuses chaque semaine pour piloter votre activité et vos clients.</p>
+      </div>
+      <div class="gain-card">
+        <div class="gain-number" aria-hidden="true">02</div>
+        <p class="gain-label">Votre équipe gagne en autonomie</p>
+        <p class="gain-desc">Des périmètres précis et un cap stable donnent à chacun la clarté nécessaire pour agir sans attendre. Moins de validations intermédiaires, plus de fluidité et d'efficacité au quotidien.</p>
+      </div>
+      <div class="gain-card">
+        <div class="gain-number" aria-hidden="true">03</div>
+        <p class="gain-label">Votre croissance devient durable et rentable</p>
+        <p class="gain-desc">Une organisation solide vous permet d'accueillir de nouveaux clients et de nouveaux collaborateurs en toute sérénité. Vous développez votre rentabilité avec un quotidien maîtrisé.</p>
+      </div>
+    </div>
+    <p class="signature" style="margin-top:3rem">Gagnez en temps, en sérénité <span>et en rentabilité chaque mois.</span></p>
+  </section>
+
+  <!-- ── Méthode ── -->
+  <section class="section how wrap beam" aria-labelledby="titre-how">
+    <div class="section-head">
+      <p class="label">Notre méthode</p>
+      <h2 id="titre-how" class="section-title wrap-text">
+        Comment nous travaillons ensemble
+      </h2>
+    </div>
+    <div class="steps wrap-text">
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <strong>Nous observons votre fonctionnement actuel</strong>
+          <p>Avant de modifier quoi que ce soit, un <strong style="display:inline;font-size:inherit;margin:0">collaborateur dédié</strong> analyse votre organisation sur le terrain : qui décide quoi, où se situent les blocages et ce qui fonctionne déjà bien. Aucun modèle rigide : nous partons de votre réalité.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <strong>Nous clarifions les rôles et les périmètres</strong>
+          <p>Nous posons par écrit qui fait quoi, qui décide quoi et dans quel cadre. Le fonctionnement devient simple, lisible et partagé avec toute l'équipe, loin des organigrammes complexes.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <strong>Nous installons des rythmes de pilotage adaptés</strong>
+          <p>Des <strong style="display:inline;font-size:inherit;margin:0">points réguliers</strong> calibrés selon votre taille, un suivi clair des priorités et des créneaux réservés à votre pilotage stratégique. Votre semaine gagne en visibilité sans alourdir votre agenda.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <strong>Nous ajustons votre cadre au fil de votre croissance</strong>
+          <p>Une organisation adaptée à une petite équipe évolue lorsque vos effectifs grandissent. Nous restons à vos côtés pour faire grandir votre structure au rythme de vos besoins.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Objections courantes ── -->
+  <section class="section objections wrap" aria-labelledby="titre-obj">
+    <div class="section-head">
+      <p class="label">Vos questions avant de démarrer</p>
+      <h2 id="titre-obj" class="section-title wrap-text">
+        Les questions que vous vous posez avant de démarrer
+      </h2>
+    </div>
+    <ul class="obj-list">
+      <li class="obj-item">
+        <p class="obj-q">«&nbsp;Nous sommes encore une petite structure, est-ce le bon moment pour structurer ?&nbsp;»</p>
+        <p class="obj-a">C'est précisément lorsque l'équipe s'agrandit que les premiers blocages apparaissent. Structurer tôt est bien plus simple et rentable que de corriger dans l'urgence, tout en offrant un cadre rassurant à vos collaborateurs.</p>
+      </li>
+      <li class="obj-item">
+        <p class="obj-q">«&nbsp;Nous avons déjà testé des outils et des tableaux, mais rien ne tient dans la durée.&nbsp;»</p>
+        <p class="obj-a">Un outil ne fonctionne que si les responsabilités sont claires au préalable. Nous posons d'abord les fondations humaines en clarifiant qui décide quoi, avant de déployer des outils simples au service de votre équipe.</p>
+      </li>
+      <li class="obj-item">
+        <p class="obj-q">«&nbsp;Je ne veux pas alourdir mon entreprise avec de la bureaucratie.&nbsp;»</p>
+        <p class="obj-a">Structurer ne signifie pas compliquer. Nous mettons en place uniquement les repères essentiels pour permettre à votre équipe d'avancer sereinement sans vous solliciter à chaque étape.</p>
+      </li>
+      <li class="obj-item">
+        <p class="obj-q">«&nbsp;Je manque de temps pour me lancer dans un grand chantier.&nbsp;»</p>
+        <p class="obj-a">Nous ne bouleversons pas votre quotidien. Nous identifions les leviers prioritaires qui allègent immédiatement votre charge mentale et nous les installons progressivement, sans ralentir votre activité.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ── Teaser expertise ── -->
+  <section class="section level2-teaser wrap" aria-labelledby="titre-level2">
+    <div class="section-head">
+      <p class="label">Aller plus loin</p>
+      <h2 id="titre-level2" class="section-title wrap-text">
+        Organisation &amp; Qualité de vie au travail
+      </h2>
+    </div>
+    <a href="rse-qualite-de-vie-au-travail.html" class="teaser-card" aria-label="Découvrir notre expertise Organisation et Qualité de vie au travail">
+      <div class="teaser-icon" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2l1.5 4.5H14l-3.75 2.75L11.5 14 8 11.25 4.5 14l1.25-4.75L2 6.5h4.5z"/></svg>
+      </div>
+      <div class="teaser-body">
+        <p class="label">Notre expertise</p>
+        <p>La structuration est un point de départ. Elle ouvre la voie à des enjeux essentiels : préserver la qualité de vie au travail durant votre croissance, bâtir une organisation durable et aligner vos ambitions économiques avec le bien-être de vos équipes. C'est toute l'expertise que nos <strong>collaborateurs dédiés</strong> mettent à votre service.</p>
+        <span class="teaser-link">
+          Découvrir notre expertise
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5"/></svg>
+        </span>
+      </div>
+    </a>
+  </section>
+
+  <!-- ── Maillage blog ── -->
+  <section class="section blog-maillage wrap" aria-labelledby="titre-blog">
+    <div class="section-head">
+      <p class="label">Ressources</p>
+      <h2 id="titre-blog" class="section-title wrap-text">
+        Sur le même sujet
+      </h2>
     </div>
     <div class="blog-grid">
-      <article class="blog-card">
-        <div class="blog-tag">Organisation</div>
-        <h3 class="blog-card-title">Déléguer sans perdre le contrôle : les trois conditions qui manquent souvent</h3>
-        <p class="blog-card-desc">Déléguer ne suffit pas si les périmètres ne sont pas posés. Voici ce qu'on vérifie systématiquement avant d'alléger l'agenda d'un dirigeant.</p>
-        <a href="#" class="blog-card-link" aria-label="Lire l'article sur la délégation">
-          À venir
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </article>
-      <article class="blog-card">
-        <div class="blog-tag">Direction</div>
-        <h3 class="blog-card-title">Cinq semaines pour poser une organisation qui tient dans une TPE de 8 personnes</h3>
-        <p class="blog-card-desc">Retour sur un accompagnement concret : ce qu'on a fait, ce qui a changé, et ce qui a résisté.</p>
-        <a href="#" class="blog-card-link" aria-label="Lire le retour d'expérience TPE">
-          À venir
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </article>
-      <article class="blog-card">
-        <div class="blog-tag">Qualité de vie au travail</div>
-        <h3 class="blog-card-title">Croissance et qualité de vie : comment éviter que l'un détruise l'autre</h3>
-        <p class="blog-card-desc">Grandir vite fragilise les équipes si l'organisation ne suit pas. Les indicateurs à surveiller pour ne pas rater le moment où ça bascule.</p>
-        <a href="#" class="blog-card-link" aria-label="Lire l'article sur croissance et qualité de vie">
-          À venir
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </article>
+      <div class="blog-card">
+        <p class="label">À venir</p>
+        <strong>Déléguer sereinement : les conditions essentielles pour libérer votre agenda</strong>
+        <p>Déléguer ne suffit pas si les périmètres restent flous. Voici les repères que nous vérifions systématiquement avant d'alléger l'agenda d'un dirigeant.</p>
+        <span class="blog-card-link" aria-hidden="true">Prochainement ↗</span>
+      </div>
+      <div class="blog-card">
+        <p class="label">À venir</p>
+        <strong>Poser une organisation solide et durable dans une TPE en croissance</strong>
+        <p>Retour sur un accompagnement concret : les actions mises en place, les gains de temps observés et les habitudes qui tiennent dans la durée.</p>
+        <span class="blog-card-link" aria-hidden="true">Prochainement ↗</span>
+      </div>
+      <div class="blog-card">
+        <p class="label">À venir</p>
+        <strong>Croissance et qualité de vie au travail : comment faire grandir les deux ensemble</strong>
+        <p>Développer son activité demande une organisation adaptée pour préserver l'équilibre des équipes. Découvrez les repères clés pour piloter votre croissance sereinement.</p>
+        <span class="blog-card-link" aria-hidden="true">Prochainement ↗</span>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ── CTA FINAL ── -->
-<section class="section cta-section" aria-labelledby="cta-title">
-  <div class="wrap wrap-text">
-    <div class="label">Passez à l'action</div>
-    <h2 id="cta-title" class="section-title">Une organisation qui tient, ça commence par un point de 15 min</h2>
-    <p class="cta-desc">On regarde ensemble où ça coince dans votre organisation aujourd'hui et ce qu'on peut faire pour libérer de la charge rapidement. Sans engagement, sans présentation commerciale.</p>
-    <a href="https://cal.com/mibcontact/15min" class="btn" target="_blank" rel="noopener">
-      <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-      Réserver mon créneau
-    </a>
-    <p class="btn-note">Gratuit · Sans engagement · Réponse sous 24 h</p>
-    <p class="signature">Gagnez en <span>temps, en sérénité</span> et en <span>rentabilité</span> chaque mois.</p>
-  </div>
-</section>
-
-<!-- ── FOOTER ── -->
-<footer class="site-footer" role="contentinfo">
-  <div class="wrap">
-    <div class="footer-top">
-      <a href="index.html" class="logo footer-logo" aria-label="MIB · Manager in Business — Accueil">
-        <span class="logo-mark">MIB</span>
-        <span class="logo-sub">Manager in Business</span>
+  <!-- ── CTA final ── -->
+  <footer class="site-footer">
+    <section class="wrap footer-cta beam" aria-labelledby="titre-contact">
+      <h2 id="titre-contact" class="cta-title">Une organisation solide commence par un diagnostic de 15 minutes</h2>
+      <p class="cta-text">
+        Échangez avec un <strong>collaborateur dédié</strong> pour identifier ce qui freine votre organisation aujourd'hui et découvrir comment libérer rapidement du temps et de la rentabilité. Sans engagement.
+      </p>
+      <div class="cta-actions">
+        <a class="btn" href="https://cal.com/mibcontact/15min" rel="noopener" target="_blank">
+        Réserver mon diagnostic gratuit
+        <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="sr-only"> (nouvel onglet)</span>
       </a>
+        <p class="btn-note">15 min · Gratuit · Sans engagement</p>
+      </div>
+      <p class="cta-mail-line">Ou par e-mail : <a class="cta-mail" href="mailto:contact@managerinbusiness.com">contact@managerinbusiness.com</a> <span class="note">· Sans engagement</span></p>
+    </section>
+
+    <div class="wrap footer-bottom">
+      <div class="footer-brand">
+        <a class="logo" href="./">
+          <span class="logo-mark">MIB</span>
+          <span class="logo-sub">Manager in Business</span>
+          <span class="sr-only"> | Accueil</span>
+        </a>
+        <p class="signature">Gagnez en temps, en sérénité <span>et en rentabilité chaque mois.</span></p>
+      </div>
       <nav class="footer-nav" aria-label="Plan du site">
         <ul>
           <li><a href="gagner-du-temps-avec-ia.html">Gagner du temps avec l'IA</a></li>
           <li><a href="fluidifier-quotidien-equipes.html">Fluidifier le quotidien des équipes</a></li>
-          <li><a href="structurer-entreprise-serenement.html" aria-current="page">Structurer son entreprise sereinement</a></li>
+          <li><a href="structurer-entreprise-serenement.html">Structurer son entreprise sereinement</a></li>
           <li><a href="attirer-plus-de-clients-qualifies.html">Attirer plus de clients qualifiés</a></li>
           <li><a href="ingenierie-data-ia.html">Automatisation, Outils &amp; IA</a></li>
           <li><a href="performance-humaine.html">Performance &amp; Énergie humaine</a></li>
@@ -496,8 +517,6 @@ button{cursor:pointer;border:0;background:transparent;font:inherit}
           <li><a href="#">Blog</a></li>
         </ul>
       </nav>
-    </div>
-    <div class="footer-bottom">
       <ul class="footer-legal">
         <li><a href="#">Mentions légales</a></li>
         <li><a href="#">Confidentialité</a></li>
@@ -508,8 +527,9 @@ button{cursor:pointer;border:0;background:transparent;font:inherit}
         <li>© 2026 MIB · Manager in Business</li>
       </ul>
     </div>
-  </div>
-</footer>
+  </footer>
+
+</main>
 
 <script>
 (function(){
