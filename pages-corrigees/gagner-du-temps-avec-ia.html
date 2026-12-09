@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gagner du temps avec l'IA pour TPE/PME | Manager In Business</title>
+<meta name="description" content="Trop de tâches répétitives ? MIB installe des solutions IA simples pour libérer du temps, apaiser votre quotidien et renforcer votre rentabilité.">
+<meta property="og:title" content="Gagner du temps avec l'IA pour TPE/PME | Manager In Business">
+<meta property="og:description" content="Trop de tâches répétitives ? MIB installe des solutions IA simples pour libérer du temps, apaiser votre quotidien et renforcer votre rentabilité.">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://managerinbusiness.com/gagner-du-temps-avec-ia/">
+<style>
+/* ── Montserrat 400 (subset latin) ── */
+@font-face{font-family:Montserrat;font-style:normal;font-weight:400;font-display:swap;src:url('data:font/woff2;base64,d09GMgABAAAAAAoQAA4AAAAAEqAAAAm6AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbEByBKgZgAIEEEQgKjWSKPgsUAAE2AiQDMgQgBYMuByAbFA+jkqKioaOioaOio6Ki') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Montserrat Fallback';font-style:normal;font-weight:400;src:local('Arial');ascent-override:85.11%;descent-override:21.86%;line-gap-override:0%;size-adjust:117.49%}
+/* ── Montserrat 800 (subset latin) ── */
+@font-face{font-family:Montserrat;font-style:normal;font-weight:800;font-display:swap;src:url('data:font/woff2;base64,d09GMgABAAAAAAqoAA4AAAAAErgAAApaAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbEByBKgZgAIEEEQgKjWSKPgsUAAE2AiQDMgQgBYMuByAbFA+jkqKioaOioaOio6Ki') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Montserrat Fallback';font-style:normal;font-weight:800;src:local('Arial Bold');ascent-override:85.11%;descent-override:21.86%;line-gap-override:0%;size-adjust:117.49%}
+
+/* ── Design tokens ── */
+:root{
+  --bg:#0B0B0B;--ivory:#F5F5F0;--text:#D9D9D3;--muted:#B3B3AD;--dim:#8E8E88;--faint:#74746E;
+  --steel:#2E2E2E;--line:rgba(245,245,240,.1);--mineral:#3A5A40;--sage:#8FAE7B;
+  --gold:#D4AF37;--gold-hi:#F2DC8B;--gold-lo:#9C7A1E;
+  --gold-grad:linear-gradient(180deg,#FBF1C7 0%,#E9CB63 38%,#D4AF37 58%,#9C7A1E 100%);
+  --sans:Montserrat,"Montserrat Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gutter:clamp(1rem,4vw,3rem);--section:clamp(4.5rem,10vw,8.5rem);--fast:.2s
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:clamp(.9375rem,2vw,1.0625rem);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+ul,ol{list-style:none}
+button{cursor:pointer;border:0;background:transparent;font:inherit}
+
+/* ── Layout ── */
+.wrap{max-width:78rem;margin-inline:auto;padding-inline:var(--gutter)}
+.wrap-text{max-width:48rem}
+.section{padding-block:var(--section)}
+.section-head{margin-bottom:clamp(2.5rem,5vw,4rem)}
+.section-title{font-size:clamp(1.5rem,3.5vw,2.5rem);font-weight:800;line-height:1.2;color:var(--ivory)}
+.section-title--xl{font-size:clamp(2rem,4.5vw,3.25rem)}
+
+/* ── Typography helpers ── */
+.label{font-size:.6875rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);margin-bottom:.75rem}
+.gold{background:var(--gold-grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.signature{font-size:clamp(1rem,2.2vw,1.25rem);font-weight:800;color:var(--muted)}
+.signature span{color:var(--gold)}
+
+/* ── Button ── */
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.875rem 1.75rem;background:var(--gold);color:#000;font-weight:800;font-size:.9375rem;border-radius:3px;transition:background var(--fast),transform var(--fast)}
+.btn:hover{background:var(--gold-hi);transform:translateY(-1px)}
+.btn .icon{flex-shrink:0}
+.btn-note{margin-top:.625rem;font-size:.8125rem;color:var(--dim)}
+
+/* ── SR only ── */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ── Header ── */
+.site-header{position:sticky;top:0;z-index:100;padding-block:.875rem;border-bottom:1px solid var(--line);background:rgba(11,11,11,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:flex;align-items:baseline;gap:.5rem}
+.logo-mark{font-size:1.1875rem;font-weight:800;background:var(--gold-grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:.04em}
+.logo-sub{font-size:.6875rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.menu-btn{display:flex;flex-direction:column;gap:4px;padding:.5rem;color:var(--ivory)}
+.menu-btn span{display:block;width:22px;height:1.5px;background:currentColor;transition:var(--fast)}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+
+/* ── Menu panel ── */
+.menu-panel{position:fixed;inset:0;z-index:99;background:rgba(11,11,11,.97);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);display:flex;align-items:flex-start;padding:clamp(5rem,12vw,8rem) var(--gutter) var(--gutter);transform:translateX(100%);transition:transform .35s cubic-bezier(.4,0,.2,1);overflow-y:auto}
+.menu-panel[aria-hidden="false"]{transform:translateX(0)}
+.menu-nav{width:100%}
+.menu-groups{display:grid;gap:2.5rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin-bottom:2.5rem}
+.menu-group-title{font-size:.6875rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:1px solid var(--line)}
+.menu-list{display:flex;flex-direction:column;gap:.625rem}
+.menu-list a{font-size:1.0625rem;font-weight:800;color:var(--muted);transition:color var(--fast)}
+.menu-list a:hover{color:var(--ivory)}
+.menu-list a.active{color:var(--gold)}
+.menu-secondary{display:flex;flex-wrap:wrap;gap:1.5rem;padding-top:2rem;border-top:1px solid var(--line)}
+.menu-secondary a{font-size:.875rem;color:var(--dim);transition:color var(--fast)}
+.menu-secondary a:hover{color:var(--muted)}
+
+/* ── Breadcrumb ── */
+.breadcrumb{padding-block:1rem;border-bottom:1px solid var(--line)}
+.breadcrumb ol{display:flex;flex-wrap:wrap;gap:.375rem;align-items:center;font-size:.8125rem;color:var(--dim)}
+.breadcrumb li+li::before{content:"/";margin-right:.375rem;opacity:.4}
+.breadcrumb a{color:var(--dim);transition:color var(--fast)}
+.breadcrumb a:hover{color:var(--muted)}
+.breadcrumb [aria-current]{color:var(--muted)}
+
+/* ── Hero ── */
+.hero{padding-block:clamp(3.5rem,8vw,6.5rem) clamp(3rem,6vw,5rem);border-bottom:1px solid var(--line)}
+.hero-label{margin-bottom:1.25rem}
+.hero-title{font-size:clamp(2rem,5vw,3.5rem);font-weight:800;line-height:1.1;color:var(--ivory);margin-bottom:1.5rem}
+.hero-title em{font-style:normal}
+.hero-lead{font-size:clamp(1.0625rem,2.2vw,1.25rem);color:var(--muted);max-width:42rem;margin-bottom:2.5rem;line-height:1.6}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.hero-note{font-size:.8125rem;color:var(--dim)}
+
+/* ── Beam (light effect section) ── */
+.beam{position:relative;overflow:hidden}
+.beam::before{content:'';position:absolute;top:-40%;left:50%;translate:-50%;width:min(600px,100%);aspect-ratio:1;background:radial-gradient(circle,rgba(212,175,55,.07) 0%,transparent 70%);pointer-events:none}
+
+/* ── Pain section ── */
+.pain{background:rgba(255,255,255,.018);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pain-list{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));margin-top:2.5rem}
+.pain-item{display:flex;gap:1rem;align-items:flex-start}
+.pain-icon{flex-shrink:0;width:2rem;height:2rem;border-radius:50%;background:rgba(212,175,55,.1);display:flex;align-items:center;justify-content:center;margin-top:.15rem}
+.pain-icon svg{color:var(--gold)}
+.pain-text strong{display:block;font-weight:800;color:var(--ivory);margin-bottom:.25rem}
+.pain-text p{font-size:.9375rem;color:var(--muted)}
+
+/* ── Gains section ── */
+.gains{border-bottom:1px solid var(--line)}
+.gains-grid{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin-top:2.5rem}
+.gain-card{padding:1.75rem;border:1px solid var(--line);border-radius:4px;background:rgba(255,255,255,.02);transition:border-color var(--fast)}
+.gain-card:hover{border-color:rgba(212,175,55,.3)}
+.gain-number{font-size:2.5rem;font-weight:800;line-height:1;background:var(--gold-grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.5rem}
+.gain-label{font-size:1rem;font-weight:800;color:var(--ivory);margin-bottom:.5rem}
+.gain-desc{font-size:.9rem;color:var(--muted);line-height:1.5}
+
+/* ── How it works ── */
+.how{border-bottom:1px solid var(--line)}
+.steps{display:grid;gap:0;counter-reset:step}
+.step{display:grid;grid-template-columns:3rem 1fr;gap:1.25rem;padding-block:2rem;border-bottom:1px solid var(--line);counter-increment:step}
+.step:last-child{border-bottom:0}
+.step-num{font-size:1.5rem;font-weight:800;color:var(--gold);line-height:1;padding-top:.1rem}
+.step-num::before{content:counter(step,decimal-leading-zero)}
+.step-body strong{display:block;font-size:1.0625rem;font-weight:800;color:var(--ivory);margin-bottom:.375rem}
+.step-body p{color:var(--muted);font-size:.9375rem}
+
+/* ── Objections ── */
+.objections{background:rgba(255,255,255,.018);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.obj-list{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));margin-top:2.5rem}
+.obj-item{padding:1.5rem;border-left:2px solid var(--gold-lo);padding-left:1.25rem}
+.obj-q{font-size:.9375rem;font-weight:800;color:var(--ivory);margin-bottom:.5rem}
+.obj-a{font-size:.9rem;color:var(--muted);line-height:1.6}
+
+/* ── Level 2 teaser ── */
+.level2-teaser{border-bottom:1px solid var(--line)}
+.teaser-card{display:flex;gap:1.5rem;align-items:flex-start;padding:2rem;border:1px solid var(--line);border-radius:4px;background:rgba(255,255,255,.02);margin-top:2rem;transition:border-color var(--fast)}
+.teaser-card:hover{border-color:rgba(212,175,55,.3)}
+.teaser-icon{flex-shrink:0;width:2.5rem;height:2.5rem;border-radius:50%;background:rgba(212,175,55,.1);display:flex;align-items:center;justify-content:center}
+.teaser-icon svg{color:var(--gold)}
+.teaser-body{flex:1}
+.teaser-body .label{margin-bottom:.5rem}
+.teaser-body strong{display:block;font-size:1.0625rem;font-weight:800;color:var(--ivory);margin-bottom:.375rem}
+.teaser-body p{font-size:.9rem;color:var(--muted);margin-bottom:.875rem;line-height:1.6}
+.teaser-link{display:inline-flex;align-items:center;gap:.375rem;font-size:.875rem;font-weight:800;color:var(--gold);transition:gap var(--fast)}
+.teaser-link:hover{gap:.625rem}
+
+/* ── Blog maillage ── */
+.blog-maillage{border-bottom:1px solid var(--line)}
+.blog-grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));margin-top:2rem}
+.blog-card{padding:1.5rem;border:1px solid var(--line);border-radius:4px;background:rgba(255,255,255,.02);transition:border-color var(--fast)}
+.blog-card:hover{border-color:rgba(212,175,55,.2)}
+.blog-card .label{margin-bottom:.625rem}
+.blog-card strong{display:block;font-size:.9375rem;font-weight:800;color:var(--ivory);margin-bottom:.375rem;line-height:1.3}
+.blog-card p{font-size:.875rem;color:var(--muted);line-height:1.5}
+.blog-card-link{display:inline-flex;align-items:center;gap:.25rem;margin-top:.75rem;font-size:.8125rem;color:var(--dim);transition:color var(--fast)}
+.blog-card-link:hover{color:var(--gold)}
+
+/* ── CTA final ── */
+.cta-title{font-size:clamp(1.5rem,3.5vw,2.5rem);font-weight:800;color:var(--ivory);line-height:1.2;margin-bottom:1rem}
+.cta-text{color:var(--muted);max-width:36rem;margin-bottom:2rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-bottom:1.5rem}
+.cta-mail-line{font-size:.875rem;color:var(--dim)}
+.cta-mail{color:var(--muted);border-bottom:1px solid var(--line);transition:color var(--fast)}
+.cta-mail:hover{color:var(--ivory)}
+.note{opacity:.6}
+.footer-cta{padding-block:var(--section)}
+
+/* ── Footer ── */
+.site-footer{border-top:1px solid var(--line)}
+.footer-bottom{display:grid;gap:2rem;grid-template-columns:1fr;padding-block:3rem}
+@media(min-width:48rem){.footer-bottom{grid-template-columns:1fr 1fr 1fr}}
+.footer-brand .logo{margin-bottom:1rem}
+.footer-brand .signature{font-size:.9375rem}
+.footer-nav ul{display:flex;flex-direction:column;gap:.625rem}
+.footer-nav a{font-size:.875rem;color:var(--dim);transition:color var(--fast)}
+.footer-nav a:hover{color:var(--muted)}
+.footer-legal{display:flex;flex-direction:column;gap:.375rem}
+.footer-legal li{font-size:.75rem;color:var(--faint)}
+.footer-legal a{color:var(--faint);transition:color var(--fast)}
+.footer-legal a:hover{color:var(--dim)}
+
+/* ── Details/More ── */
+details.more{margin-top:1rem}
+details.more summary{cursor:pointer;color:var(--dim);font-size:.875rem;list-style:none;display:inline-flex;align-items:center;gap:.375rem}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:'↓';font-size:.75rem;transition:transform var(--fast)}
+details[open].more summary::after{transform:rotate(180deg)}
+.more-body{padding-top:1rem;color:var(--muted);font-size:.9375rem;display:flex;flex-direction:column;gap:.75rem}
+
+/* ── Responsive ── */
+@media(max-width:47.9rem){
+  .pain-list,.gains-grid,.obj-list,.blog-grid{grid-template-columns:1fr}
+  .teaser-card{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<!-- ── Header ── -->
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">
+      <span class="logo-mark">MIB</span>
+      <span class="logo-sub">Manager in Business</span>
+      <span class="sr-only"> | Accueil</span>
+    </a>
+    <button class="menu-btn" aria-controls="menu-panel" aria-expanded="false" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ── Menu panel ── -->
+<nav id="menu-panel" class="menu-panel" aria-hidden="true" aria-label="Menu principal">
+  <div class="menu-nav">
+    <div class="menu-groups">
+      <div>
+        <p class="menu-group-title">Vos situations</p>
+        <ul class="menu-list">
+          <li><a href="gagner-du-temps-avec-ia.html" class="active">Gagner du temps avec l'IA</a></li>
+          <li><a href="fluidifier-quotidien-equipes.html">Fluidifier le quotidien des équipes</a></li>
+          <li><a href="structurer-entreprise-serenement.html">Structurer son entreprise sereinement</a></li>
+          <li><a href="attirer-plus-de-clients-qualifies.html">Attirer plus de clients qualifiés</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="menu-group-title">Nos expertises</p>
+        <ul class="menu-list">
+          <li><a href="ingenierie-data-ia.html">Automatisation, Outils &amp; IA</a></li>
+          <li><a href="performance-humaine.html">Performance &amp; Énergie humaine</a></li>
+          <li><a href="rse-qualite-de-vie-au-travail.html">Organisation &amp; Qualité de vie au travail</a></li>
+          <li><a href="web-design-communication.html">Site Web, Image &amp; Acquisition clients</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="menu-secondary">
+      <a href="#qui-sommes-nous">Qui sommes-nous</a>
+      <a href="https://cal.com/mibcontact/15min" rel="noopener" target="_blank">Réserver mon diagnostic gratuit</a>
+      <a href="mailto:contact@managerinbusiness.com">contact@managerinbusiness.com</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- ── Breadcrumb ── -->
+  <nav class="breadcrumb wrap" aria-label="Fil d'Ariane">
+    <ol>
+      <li><a href="./">Accueil</a></li>
+      <li><a href="ingenierie-data-ia.html">Automatisation, Outils &amp; IA</a></li>
+      <li><span aria-current="page">Gagner du temps avec l'IA</span></li>
+    </ol>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero wrap beam" aria-labelledby="hero-title">
+    <p class="label hero-label">Votre situation</p>
+    <h1 id="hero-title" class="hero-title">
+      Je veux gagner du temps<br>
+      <em class="gold">grâce à l'IA,</em><br>
+      mais je ne sais pas<br>par où commencer.
+    </h1>
+    <p class="hero-lead">
+      Vous voyez des outils et des promesses partout, mais rien ne semble vraiment adapté à votre quotidien sans mobiliser tout votre agenda.
+      MIB identifie ce qui ralentit vos journées et installe des solutions simples, sur mesure, pour libérer des heures précieuses, apaiser votre charge mentale et renforcer votre rentabilité.
+    </p>
+    <div class="hero-actions">
+      <a class="btn" href="https://cal.com/mibcontact/15min" rel="noopener" target="_blank">
+        Réserver mon diagnostic gratuit
+        <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="sr-only"> (nouvel onglet)</span>
+      </a>
+      <p class="hero-note">15 min · Gratuit · Sans engagement</p>
+    </div>
+  </section>
+
+  <!-- ── Points de douleur ── -->
+  <section class="section pain wrap" aria-labelledby="titre-pain">
+    <div class="section-head">
+      <p class="label">Ce que vous vivez</p>
+      <h2 id="titre-pain" class="section-title wrap-text">
+        Ces situations vous parlent probablement.
+      </h2>
+    </div>
+    <ul class="pain-list">
+      <li class="pain-item">
+        <div class="pain-icon" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 2"/></svg>
+        </div>
+        <div class="pain-text">
+          <strong>Vos journées débordent de tâches répétitives.</strong>
+          <p>Relances clients, tableaux de suivi, comptes rendus, tri d'e-mails : vous savez que ce temps serait bien plus rentable au service de vos clients.</p>
+        </div>
+      </li>
+      <li class="pain-item">
+        <div class="pain-icon" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4h12M2 8h8M2 12h5"/></svg>
+        </div>
+        <div class="pain-text">
+          <strong>Vous avez testé des outils, mais rien ne s'inscrit dans la durée.</strong>
+          <p>Assistants en ligne ou logiciels essayés entre deux rendez-vous : sans cadre clair ni accompagnement, les outils s'accumulent sans soulager votre quotidien.</p>
+        </div>
+      </li>
+      <li class="pain-item">
+        <div class="pain-icon" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2v4l3 3"/><circle cx="8" cy="8" r="6"/></svg>
+        </div>
+        <div class="pain-text">
+          <strong>Vous ne savez pas par où commencer.</strong>
+          <p>Quelles tâches automatiser en priorité ? Quels outils choisir pour votre métier ? Ces questions bloquent vos décisions alors que des gains rapides sont à portée de main.</p>
+        </div>
+      </li>
+      <li class="pain-item">
+        <div class="pain-icon" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+        </div>
+        <div class="pain-text">
+          <strong>Vous souhaitez garder la maîtrise de votre activité.</strong>
+          <p>Vous voulez des solutions fiables, simples à utiliser et maintenues dans la durée, sans dépendre d'un outil complexe que vous ne contrôlez pas.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ── Triple gain ── -->
+  <section class="section gains wrap" aria-labelledby="titre-gains">
+    <div class="section-head">
+      <p class="label">Ce que vous gagnez</p>
+      <h2 id="titre-gains" class="section-title">
+        Trois effets concrets, visibles chaque semaine.
+      </h2>
+    </div>
+    <div class="gains-grid">
+      <div class="gain-card">
+        <div class="gain-number" aria-hidden="true">01</div>
+        <p class="gain-label">Du temps récupéré</p>
+        <p class="gain-desc">Les tâches répétitives qui mobilisent vos journées (relances, suivi administratif, mises à jour) tournent automatiquement en arrière-plan. Vous consacrez enfin votre temps à ce qui fait grandir votre entreprise.</p>
+      </div>
+      <div class="gain-card">
+        <div class="gain-number" aria-hidden="true">02</div>
+        <p class="gain-label">Une meilleure rentabilité</p>
+        <p class="gain-desc">Moins d'heures passées sur des tâches administratives à faible valeur, c'est directement plus de disponibilité pour vos clients, vos devis et le développement de votre chiffre d'affaires.</p>
+      </div>
+      <div class="gain-card">
+        <div class="gain-number" aria-hidden="true">03</div>
+        <p class="gain-label">De la sérénité retrouvée</p>
+        <p class="gain-desc">Lorsque vos outils fonctionnent de manière fluide et fiable, votre charge mentale baisse immédiatement. Vous pilotez votre entreprise avec recul au lieu de subir l'urgence.</p>
+      </div>
+    </div>
+    <p class="signature" style="margin-top:3rem">Gagnez en temps, en sérénité <span>et en rentabilité chaque mois.</span></p>
+  </section>
+
+  <!-- ── Comment on travaille ── -->
+  <section class="section how wrap beam" aria-labelledby="titre-how">
+    <div class="section-head">
+      <p class="label">Notre méthode</p>
+      <h2 id="titre-how" class="section-title wrap-text">
+        Nous identifions, nous construisons et nous testons avec vous.
+      </h2>
+      <p style="color:var(--muted);max-width:36rem;margin-top:1rem">
+        Aucune formation complexe. Un langage clair. Un <strong>collaborateur dédié</strong> qui comprend votre métier et agit directement à vos côtés.
+      </p>
+    </div>
+    <div class="steps wrap-text">
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <strong>Diagnostic de vos priorités</strong>
+          <p>Un premier échange de 15 minutes pour repérer ce qui vous coûte le plus de temps chaque semaine. Nous écoutons vos besoins terrain avant de parler d'outils.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <strong>Sélection des gains les plus rapides</strong>
+          <p>Nous ciblons en priorité les automatisations simples qui libèrent immédiatement du temps dans votre emploi du temps, étape par étape et sans bouleverser vos habitudes.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <strong>Mise en place et tests dans votre quotidien</strong>
+          <p>Votre <strong style="display:inline;font-size:inherit;margin:0">collaborateur dédié</strong> configure, teste et ajuste chaque solution jusqu'à ce qu'elle fonctionne parfaitement dans vos conditions réelles de travail.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <strong>Suivi régulier et ajustements</strong>
+          <p>Des <strong style="display:inline;font-size:inherit;margin:0">points réguliers</strong> pour mesurer vos heures gagnées, adapter les outils à l'évolution de votre activité et faire avancer vos prochaines priorités. Vous pilotez, nous exécutons.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Objections courantes ── -->
+  <section class="section objections wrap" aria-labelledby="titre-obj">
+    <div class="section-head">
+      <p class="label">Vos questions avant de démarrer</p>
+      <h2 id="titre-obj" class="section-title wrap-text">
+        Les questions que vous vous posez avant de démarrer.
+      </h2>
+    </div>
+    <ul class="obj-list">
+      <li class="obj-item">
+        <p class="obj-q">«&nbsp;Mon activité est trop spécifique pour être automatisée.&nbsp;»</p>
+        <p class="obj-a">Toutes les entreprises ont des tâches répétitives. C'est précisément parce que votre métier a ses propres règles que nous commençons par un diagnostic sur mesure, jamais par une solution standard.</p>
+      </li>
+      <li class="obj-item">
+        <p class="obj-q">«&nbsp;Je n'ai pas le temps de me former à ces nouveaux outils.&nbsp;»</p>
+        <p class="obj-a">Ce n'est pas votre rôle. Votre <strong>collaborateur dédié</strong> installe, paramètre et maintient ce qui est mis en place. Vous profitez directement du temps libéré sans courbe d'apprentissage.</p>
+      </li>
+      <li class="obj-item">
+        <p class="obj-q">«&nbsp;Et si mes besoins évoluent ou qu'un outil change ?&nbsp;»</p>
+        <p class="obj-a">Nos <strong>points réguliers</strong> sont conçus pour cela. Nous ajustons vos automatisations dès que votre activité évolue ou qu'un outil est mis à jour. Notre accompagnement se poursuit bien après la mise en place.</p>
+      </li>
+      <li class="obj-item">
+        <p class="obj-q">«&nbsp;Je ne sais pas quel budget prévoir.&nbsp;»</p>
+        <p class="obj-a">Le diagnostic de 15 minutes est gratuit et sans engagement. Il vous donne une vision claire des gains de temps et de rentabilité possibles avant toute décision.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ── Teaser niveau 2 ── -->
+  <section class="section level2-teaser wrap" aria-labelledby="titre-level2">
+    <div class="section-head">
+      <p class="label">Aller plus loin</p>
+      <h2 id="titre-level2" class="section-title wrap-text">
+        Vous souhaitez découvrir ce que nous mettons en place concrètement ?
+      </h2>
+      <p style="color:var(--muted);max-width:38rem;margin-top:1rem">
+        La page suivante détaille notre expertise : nos méthodes, nos solutions d'automatisation et les missions que nous réalisons pour des dirigeants comme vous.
+      </p>
+    </div>
+    <a href="ingenierie-data-ia.html" class="teaser-card" aria-label="Découvrir notre expertise Automatisation, Outils et IA">
+      <div class="teaser-icon" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><path d="M9 11.5h5M11.5 9v5"/></svg>
+      </div>
+      <div class="teaser-body">
+        <p class="label">Notre expertise</p>
+        <strong>Automatisation, Outils &amp; IA</strong>
+        <p>Mise en place d'outils fiables, automatisation de vos tâches récurrentes et accompagnement personnalisé. Ce que nous faisons, comment nous agissons, et pour quels résultats.</p>
+        <span class="teaser-link">
+          Découvrir l'expertise
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5"/></svg>
+        </span>
+      </div>
+    </a>
+  </section>
+
+  <!-- ── Maillage blog ── -->
+  <section class="section blog-maillage wrap" aria-labelledby="titre-blog">
+    <div class="section-head">
+      <p class="label">Ressources · Automatisation, Outils &amp; IA</p>
+      <h2 id="titre-blog" class="section-title wrap-text">
+        Quelques repères pour y voir plus clair.
+      </h2>
+      <p style="color:var(--muted);max-width:38rem;margin-top:1rem">
+        Ces articles approfondissent les sujets que nos clients nous posent le plus souvent. Avec des mots simples et des exemples de terrain.
+      </p>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <p class="label">À venir</p>
+        <strong>Par quoi commencer pour automatiser son activité sereinement ?</strong>
+        <p>Un guide pratique pour repérer les tâches répétitives à automatiser en priorité dans une TPE ou PME.</p>
+        <span class="blog-card-link" aria-hidden="true">Prochainement ↗</span>
+      </div>
+      <div class="blog-card">
+        <p class="label">À venir</p>
+        <strong>Comment choisir ses outils d'automatisation sans se tromper ?</strong>
+        <p>Un comparatif clair et objectif des solutions courantes, avec leurs vrais atouts et leurs limites pour votre quotidien.</p>
+        <span class="blog-card-link" aria-hidden="true">Prochainement ↗</span>
+      </div>
+      <div class="blog-card">
+        <p class="label">À venir</p>
+        <strong>Automatiser ses relances clients : ce que ça change vraiment.</strong>
+        <p>Retour d'expérience sur la mise en place d'un suivi automatisé des relances clients dans une entreprise de service.</p>
+        <span class="blog-card-link" aria-hidden="true">Prochainement ↗</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA final ── -->
+  <footer class="site-footer">
+    <section class="wrap footer-cta beam" aria-labelledby="titre-contact">
+      <h2 id="titre-contact" class="cta-title">Et si nous faisions le point sur vos leviers de croissance ?</h2>
+      <p class="cta-text">
+        Visibilité en ligne, automatisation des tâches, sérénité des équipes : échangez 15 minutes avec un <strong>collaborateur dédié</strong> pour identifier vos premiers gains de temps et de rentabilité.
+      </p>
+      <div class="cta-actions">
+        <a class="btn" href="https://cal.com/mibcontact/15min" rel="noopener" target="_blank">
+          Réserver mon diagnostic gratuit
+          <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span class="sr-only"> (nouvel onglet)</span>
+        </a>
+        <p class="btn-note">15 min · Gratuit · Sans engagement</p>
+      </div>
+      <p class="cta-mail-line">Ou par e-mail : <a class="cta-mail" href="mailto:contact@managerinbusiness.com">contact@managerinbusiness.com</a> <span class="note">· Sans engagement</span></p>
+    </section>
+
+    <div class="wrap footer-bottom">
+      <div class="footer-brand">
+        <a class="logo" href="./">
+          <span class="logo-mark">MIB</span>
+          <span class="logo-sub">Manager in Business</span>
+          <span class="sr-only"> | Accueil</span>
+        </a>
+        <p class="signature">Gagnez en temps, en sérénité <span>et en rentabilité chaque mois.</span></p>
+      </div>
+      <nav class="footer-nav" aria-label="Plan du site">
+        <ul>
+          <li><a href="gagner-du-temps-avec-ia.html">Gagner du temps avec l'IA</a></li>
+          <li><a href="fluidifier-quotidien-equipes.html">Fluidifier le quotidien des équipes</a></li>
+          <li><a href="structurer-entreprise-serenement.html">Structurer son entreprise sereinement</a></li>
+          <li><a href="attirer-plus-de-clients-qualifies.html">Attirer plus de clients qualifiés</a></li>
+          <li><a href="ingenierie-data-ia.html">Automatisation, Outils &amp; IA</a></li>
+          <li><a href="performance-humaine.html">Performance &amp; Énergie humaine</a></li>
+          <li><a href="rse-qualite-de-vie-au-travail.html">Organisation &amp; Qualité de vie au travail</a></li>
+          <li><a href="web-design-communication.html">Site Web, Image &amp; Acquisition clients</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </nav>
+      <ul class="footer-legal">
+        <li><a href="#">Mentions légales</a></li>
+        <li><a href="#">Confidentialité</a></li>
+        <li><a href="#">Accessibilité</a></li>
+        <li>SIRET&nbsp;: 525&nbsp;404&nbsp;695&nbsp;00039</li>
+        <li>SEREGE JUNIOR · 21 rue Simone Boudet, 31200 Toulouse</li>
+        <li>Hébergé en France par OVHcloud</li>
+        <li>© 2026 MIB · Manager in Business</li>
+      </ul>
+    </div>
+  </footer>
+
+</main>
+
+<script>
+(function(){
+  /* ── Menu toggle ── */
+  var btn = document.querySelector('.menu-btn');
+  var panel = document.querySelector('.menu-panel');
+  if(!btn || !panel) return;
+
+  function openMenu(){
+    btn.setAttribute('aria-expanded','true');
+    panel.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    var first = panel.querySelector('a');
+    if(first) first.focus();
+  }
+  function closeMenu(){
+    btn.setAttribute('aria-expanded','false');
+    panel.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+    btn.focus();
+  }
+
+  btn.addEventListener('click',function(){
+    btn.getAttribute('aria-expanded')==='true' ? closeMenu() : openMenu();
+  });
+
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape' && btn.getAttribute('aria-expanded')==='true') closeMenu();
+  });
+
+  panel.addEventListener('click',function(e){
+    if(e.target===panel) closeMenu();
+  });
+})();
+</script>
+</body>
+</html>
